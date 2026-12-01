@@ -2,8 +2,8 @@ const fs=require('node:fs'),assert=require('node:assert/strict');
 const {page,event,near}=require('./test-reader.cjs');
 const lectures=JSON.parse(fs.readFileSync('content/lectures.json')),coverage=JSON.parse(fs.readFileSync('content/source-coverage.json'));
 const topics=lectures.flatMap(l=>l.topics),refs=new Set(topics.flatMap(t=>[...t.sources,...t.variants||[]].map(r=>r.deck+':'+r.page)));
-assert.equal(lectures.length,9);assert.equal(topics.length,60);assert.equal(new Set(topics.map(t=>t.id)).size,60);
-assert.equal(Object.values(coverage).reduce((n,d)=>n+d.pages.length,0),554,'Every supplied slide/page is accounted for');
+assert.equal(lectures.length,15);assert.equal(topics.length,91);assert.equal(new Set(topics.map(t=>t.id)).size,91);
+assert.equal(Object.values(coverage).reduce((n,d)=>n+d.pages.length,0),946,'Every supplied slide/page is accounted for');
 for(const [deck,data] of Object.entries(coverage))for(const p of data.pages){assert.ok(['mapped-source','context-only'].includes(p.status));if(p.status==='mapped-source'){const key=p.equivalent?`${p.equivalent.deck}:${p.equivalent.page}`:`${deck}:${p.page}`;assert.ok(refs.has(key),key+' has a topic mapping');}else assert.ok(p.reason?.length>20);}
 assert.equal(fs.existsSync('assets/lecture-material'),false,'Slide image exports are removed');
 const visuals=require('./lecture-visuals.js');
@@ -17,7 +17,7 @@ near(10*.2+3*.1+.2*.5,2.4);assert.ok(Math.abs(2.4/Math.sqrt(109.13*.3)-.4195)<.0
 // Integrate the rectangular pulse independently: confirm the corrected sine coefficient.
 let coefficient=0;const N=100000;for(let i=0;i<N;i++){const angle=(i+.5)*Math.PI/N;coefficient+=Math.sin(angle)*Math.PI/N/Math.PI;}assert.ok(Math.abs(coefficient-2/Math.PI)<1e-9);
 (async()=>{
- const p=await page('lectures.html');assert.equal(p.d.querySelectorAll('.lecture-catalog-entry').length,9);assert.equal(p.d.querySelector('.course-loading'),null);
+ const p=await page('lectures.html');assert.equal(p.d.querySelectorAll('.lecture-catalog-entry').length,15);assert.equal(p.d.querySelector('.course-loading'),null);
  const search=p.d.querySelector('#course-search');search.value='Fourier';event(p.w,search);assert.match(p.d.querySelector('#lecture-catalog').textContent,/Decompose first/);search.value='a phrase not in the material';event(p.w,search);assert.match(p.d.querySelector('#search-count').textContent,/0 matching/);
  for(const lecture of lectures){await p.route('#'+lecture.id);assert.equal(p.d.querySelectorAll('.lecture-outline a').length,lecture.topics.length);for(const topic of lecture.topics){await p.route('#'+lecture.id+'/'+topic.id);assert.equal(p.d.querySelectorAll('.lecture-topic').length,1);assert.equal(p.d.querySelector('.lecture-topic h2').textContent,topic.title);assert.equal(p.d.querySelectorAll('.katex-error').length,0,topic.id);assert.equal(p.d.querySelectorAll('.lecture-topic img,.lecture-topic image,.lecture-topic iframe,.lecture-topic object').length,0,'No embedded slides or raster illustrations');if(visuals.ids.includes(topic.id))assert.ok(p.d.querySelector('.native-figure,.lecture-table-wrap'),topic.id+' has native material');assert.equal(p.d.querySelectorAll('.lecture-worked').length,topic.sections?.length||0);}}
  await p.route('#circuit-basics/resistance');const retained=p.d.querySelector('.lecture-topic'),slider=p.d.querySelector('[data-control=r]');slider.value=9;event(p.w,slider);await p.route('#dc-methods/thevenin-norton');await p.route('#circuit-basics/resistance');assert.equal(p.d.querySelector('.lecture-topic'),retained);assert.equal(p.d.querySelector('[data-control=r]').value,'9');assert.equal(p.w.localStorage.length,0);
@@ -27,5 +27,5 @@ let coefficient=0;const N=100000;for(let i=0;i<N;i++){const angle=(i+.5)*Math.PI
  assert.equal(p.errors.length,0);p.close();
  for(const invalid of [7,'invalid',[],{resistance:9}]){const q=await page('lectures.html','#circuit-basics/resistance',{'eee-lecture-session':invalid});assert.ok(q.d.querySelector('.lecture-topic'));q.d.querySelector('[data-control=r]').value=5;event(q.w,q.d.querySelector('[data-control=r]'));assert.equal(q.errors.length,0);q.close();}
  const home=await page('index.html');assert.match(home.d.querySelector('.landing-professor').textContent,/Luo Haiyun/);assert.equal(home.d.querySelector('.landing-professor img').getAttribute('src'),'assets/luo-haiyun.jpg');assert.equal(home.d.querySelectorAll('.faculty-links a').length,2);home.close();
- console.log('PASS: 554 source pages mapped; 60 topics render without slide images; native diagrams, equations, worked sections, search, navigation, session state, whole-lecture printing and instructor attribution.');
+ console.log('PASS: 946 source pages mapped; 91 topics render without slide images; native diagrams, equations, worked sections, search, navigation, session state, whole-lecture printing and instructor attribution.');
 })().catch(e=>{console.error(e);process.exit(1)});

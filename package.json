@@ -2,7 +2,7 @@
   "name": "thu-electrical-electronic-engineering",
   "private": true,
   "scripts": {
-    "test:interface": "node scripts/build-lecture-content.cjs --check && node test-reader.cjs && node test-lectures.cjs && node test-lecture-numerics.cjs"
+    "test:interface": "node scripts/build-lecture-content.cjs --check && node test-reader.cjs && node test-lectures.cjs && node test-lecture-numerics.cjs && node test-analog.cjs && node test-drill.cjs"
   },
   "devDependencies": {
     "jsdom": "26.1.0"

@@ -1850,6 +1850,2127 @@
     ]
   },
   {
+    "id": "transients",
+    "title": "Switching and first-order transients",
+    "subtitle": "L06 · Transient analysis",
+    "outcomes": [
+      "Find initial values with the switching rule.",
+      "Write any first-order response with the three-element method.",
+      "Sketch RC and RL responses, including pulse inputs."
+    ],
+    "topics": [
+      {
+        "id": "switching-rule",
+        "title": "What cannot jump when a switch moves",
+        "sources": [
+          {
+            "deck": "l06",
+            "page": 3
+          },
+          {
+            "deck": "l06",
+            "page": 4
+          },
+          {
+            "deck": "l06",
+            "page": 5
+          },
+          {
+            "deck": "l06",
+            "page": 6
+          },
+          {
+            "deck": "l06",
+            "page": 7
+          },
+          {
+            "deck": "l06",
+            "page": 8
+          },
+          {
+            "deck": "l06",
+            "page": 9
+          },
+          {
+            "deck": "l06",
+            "page": 10
+          },
+          {
+            "deck": "l06",
+            "page": 11
+          },
+          {
+            "deck": "l06",
+            "page": 12
+          },
+          {
+            "deck": "l06",
+            "page": 13
+          },
+          {
+            "deck": "l06",
+            "page": 14
+          },
+          {
+            "deck": "l06",
+            "page": 15
+          }
+        ],
+        "body": "A transient is the short change from one steady state to another after a switch moves, a source steps or a part changes. Call the instant just before switching 0− and just after 0+.\nCapacitor voltage and inductor current cannot jump, as long as currents and voltages stay finite:\n$$u_C(0_+)=u_C(0_-),\\qquad i_L(0_+)=i_L(0_-)$$\nWhy: a jump in uC would need infinite current, because i = C du/dt. A jump in iL would need infinite voltage, because u = L di/dt. The stored energies ½Cu² and ½Li² cannot change in zero time.\nEverything else may jump: resistor voltages and currents, the capacitor current, the inductor voltage. Find them from the circuit at 0+.\nThe 0+ circuit: replace a capacitor by a voltage source uC(0+), or by a short if uC(0+) = 0. Replace an inductor by a current source iL(0+), or by an open circuit if iL(0+) = 0. Then use the usual DC methods.\nThe final circuit (t → ∞, DC sources): capacitor = open circuit, inductor = short circuit.",
+        "sections": [
+          {
+            "title": "Worked example: values at 0+ and at the end",
+            "body": "A 9 V source, R1 = 3 kΩ in series, then R2 = 6 kΩ in parallel with an empty capacitor. The switch closes at t = 0.\nuC(0−) = 0, so uC(0+) = 0. At 0+ the capacitor is a short, which also shorts R2:\n$$i_{R2}(0_+)=0,\\qquad i_C(0_+)=\\frac{9\\ \\mathrm V}{3\\ \\mathrm{k\\Omega}}=3\\ \\mathrm{mA}$$\nLong after, the capacitor is open and R1, R2 form a divider:\n$$u_C(\\infty)=9\\cdot\\frac{6}{3+6}=6\\ \\mathrm V,\\qquad i_C(\\infty)=0$$\nSo iC jumps from 0 to 3 mA at the switch and then dies away, while uC rises smoothly from 0 to 6 V."
+          }
+        ],
+        "check": {
+          "question": "Just before t = 0 a coil carries iL = 2 A. At t = 0 a switch opens and the coil current must flow through a 50 Ω resistor. What is that resistor’s voltage at 0+?",
+          "options": [
+            "0 V",
+            "100 V",
+            "It cannot be found"
+          ],
+          "answer": 1,
+          "explanation": "iL(0+) = iL(0−) = 2 A, and all of it flows through 50 Ω: 2 × 50 = 100 V. The coil’s voltage jumps; its current does not."
+        },
+        "drill": [
+          "rc-step"
+        ]
+      },
+      {
+        "id": "rc-charging",
+        "title": "Charging and discharging a capacitor",
+        "sources": [
+          {
+            "deck": "l06",
+            "page": 16
+          },
+          {
+            "deck": "l06",
+            "page": 17
+          },
+          {
+            "deck": "l06",
+            "page": 18
+          },
+          {
+            "deck": "l06",
+            "page": 19
+          },
+          {
+            "deck": "l06",
+            "page": 20
+          },
+          {
+            "deck": "l06",
+            "page": 21
+          },
+          {
+            "deck": "l06",
+            "page": 22
+          },
+          {
+            "deck": "l06",
+            "page": 23
+          },
+          {
+            "deck": "l06",
+            "page": 24
+          }
+        ],
+        "body": "Close a switch so that a source U charges an empty capacitor through R. KVL around the loop gives a first-order equation:\n$$RC\\frac{du_C}{dt}+u_C=U,\\qquad u_C(0_+)=0$$\nIts solution rises toward U:\n$$u_C(t)=U\\left(1-e^{-t/\\tau}\\right),\\qquad i(t)=\\frac UR\\,e^{-t/\\tau},\\qquad \\tau=RC$$\nτ is the time constant. With R in Ω and C in F, τ is in seconds (kΩ × µF gives ms). After one τ the capacitor has covered 63.2 % of the change, after 3τ 95 %, after 5τ 99.3 %. In practice the transient is over after 3τ to 5τ.\nThe current jumps to U/R at the switch, then decays. At every instant uR + uC = U.\nDischarge: a capacitor charged to U0 and left with only R decays to zero:\n$$u_C(t)=U_0\\,e^{-t/\\tau},\\qquad i(t)=-\\frac{U_0}{R}\\,e^{-t/\\tau}$$\nA larger τ gives a slower curve. If the curve kept its starting slope, it would reach the final value after exactly one τ.",
+        "experiment": "rc-step",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "U = 10 V, R = 10 kΩ, C = 100 µF, capacitor empty.\n$$\\tau=10\\ \\mathrm{k\\Omega}\\times100\\ \\mu\\mathrm F=1\\ \\mathrm s$$\nAt t = 1 s: uC = 10(1 − e⁻¹) = 6.32 V. At t = 3 s: uC = 9.50 V. The starting current is 10 V / 10 kΩ = 1 mA.\nWhen does uC reach 9 V? Solve 9 = 10(1 − e^(−t/τ)):\n$$t=-\\tau\\ln(1-0.9)=2.303\\ \\mathrm s$$"
+          }
+        ],
+        "check": {
+          "question": "τ = 2 ms. Roughly when has the capacitor finished charging?",
+          "options": [
+            "After 2 ms",
+            "After about 6–10 ms",
+            "Never, so the question has no answer"
+          ],
+          "answer": 1,
+          "explanation": "After one τ only 63 % of the change has happened. After 3τ to 5τ (6–10 ms) it is practically complete."
+        },
+        "drill": [
+          "rc-step"
+        ]
+      },
+      {
+        "id": "rl-circuits",
+        "title": "Inductors: the current takes time",
+        "sources": [
+          {
+            "deck": "l06",
+            "page": 25
+          },
+          {
+            "deck": "l06",
+            "page": 26
+          }
+        ],
+        "body": "Connect a source U to R and L in series. The coil current starts at 0 and rises:\n$$L\\frac{di_L}{dt}+Ri_L=U\\quad\\Rightarrow\\quad i_L(t)=\\frac UR\\left(1-e^{-t/\\tau}\\right),\\qquad \\tau=\\frac LR$$\nThe coil voltage jumps to U at the switch and then decays:\n$$u_L(t)=U\\,e^{-t/\\tau}$$\nZero input: a coil carrying I0 and left with only R decays as iL = I0 e^(−t/τ).\nNote the difference: for RC, a larger R makes the transient slower; for RL, a larger R makes it faster.\nCareful with a switch in series with a coil. When it opens, the coil current is forced through whatever is left, for example a voltmeter. A large resistance R′ gives a voltage of I0R′ at 0+, often hundreds or thousands of volts. Relays and motors get a freewheeling diode across the coil so the current has a safe path.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "U = 10 V, R = 100 Ω, L = 0.5 H.\n$$\\tau=\\frac{0.5}{100}=5\\ \\mathrm{ms},\\qquad i_L(\\infty)=\\frac{10}{100}=0.1\\ \\mathrm A$$\nAt t = 5 ms the current is 63.2 mA.\nLong after, the switch opens and only a voltmeter with 10 kΩ internal resistance is left across the coil. The coil keeps pushing 0.1 A, now through 10 kΩ: the voltmeter sees 1000 V at 0+, with the polarity reversed compared with before. The new time constant is 0.5 H / 10 kΩ = 50 µs, so the spike is short but dangerous."
+          }
+        ],
+        "check": {
+          "question": "You double R in an RL circuit. The transient becomes…",
+          "options": [
+            "slower",
+            "faster",
+            "unchanged"
+          ],
+          "answer": 1,
+          "explanation": "τ = L/R. Doubling R halves τ, so the current settles faster."
+        },
+        "drill": [
+          "rl-step"
+        ]
+      },
+      {
+        "id": "three-element",
+        "title": "The three-element method",
+        "sources": [
+          {
+            "deck": "l06",
+            "page": 27
+          },
+          {
+            "deck": "l06",
+            "page": 28
+          },
+          {
+            "deck": "l06",
+            "page": 29
+          },
+          {
+            "deck": "l06",
+            "page": 30
+          },
+          {
+            "deck": "l06",
+            "page": 31
+          },
+          {
+            "deck": "l06",
+            "page": 32
+          },
+          {
+            "deck": "l06",
+            "page": 33
+          },
+          {
+            "deck": "l06",
+            "page": 34
+          },
+          {
+            "deck": "l06",
+            "page": 35
+          },
+          {
+            "deck": "l06",
+            "page": 36
+          },
+          {
+            "deck": "l06",
+            "page": 37
+          },
+          {
+            "deck": "l06",
+            "page": 38
+          }
+        ],
+        "body": "Any voltage or current in a first-order circuit (one capacitor or one inductor after simplifying) with DC sources has the same shape:\n$$f(t)=f(\\infty)+\\big[f(0_+)-f(\\infty)\\big]\\,e^{-t/\\tau}$$\nSo you only need three numbers.\n1. Initial value f(0+). Find uC(0−) or iL(0−) from the old steady state, keep it at 0+, then solve the 0+ circuit for the quantity you want.\n2. Final value f(∞). Solve the new DC steady state: capacitor open, inductor short.\n3. Time constant τ = R0C or τ = L/R0. R0 is the resistance seen from the capacitor or inductor terminals with all independent sources switched off: voltage sources shorted, current sources opened.\nThen write f(t) and sketch it: it starts at f(0+), heads toward f(∞), and is practically there after 3τ to 5τ.\nIt works for any quantity, not only uC or iL, as long as you find that quantity’s own f(0+).",
+        "sections": [
+          {
+            "title": "Worked example 1: charging through a divider",
+            "body": "A 12 V source, R1 = 6 kΩ, R2 = 3 kΩ across C = 10 µF. C is empty; the switch closes at t = 0.\nInitial: uC(0+) = uC(0−) = 0.\nFinal: C is open, so uC(∞) = 12 × 3/(6 + 3) = 4 V.\nTime constant: short the source. C sees R1 ∥ R2 = 2 kΩ, so τ = 2 kΩ × 10 µF = 20 ms.\n$$u_C(t)=4\\left(1-e^{-t/20\\,\\mathrm{ms}}\\right)\\ \\mathrm V$$\nAt t = 20 ms, uC = 2.53 V."
+          },
+          {
+            "title": "Worked example 2: a current that jumps",
+            "body": "Same circuit: find i1, the current in R1.\nAt 0+ the capacitor is a short, so i1(0+) = 12/6 = 2 mA. At the end, i1(∞) = 12/(6 + 3) = 1.333 mA. τ is the same 20 ms:\n$$i_1(t)=1.333+0.667\\,e^{-t/20\\,\\mathrm{ms}}\\ \\mathrm{mA}$$\ni1 jumps at t = 0 even though uC does not."
+          },
+          {
+            "title": "Worked example 3: discharge",
+            "body": "Long after, R1 is disconnected at t = 0. Now uC(0+) = 4 V, uC(∞) = 0 and C sees only R2, so τ = 3 kΩ × 10 µF = 30 ms:\n$$u_C(t)=4\\,e^{-t/30\\,\\mathrm{ms}}\\ \\mathrm V$$"
+          }
+        ],
+        "check": {
+          "question": "To find τ, what do you do with an ideal current source?",
+          "options": [
+            "Replace it by a short",
+            "Replace it by an open circuit",
+            "Leave it in"
+          ],
+          "answer": 1,
+          "explanation": "Switching off a current source means zero current: an open circuit. Voltage sources become shorts."
+        },
+        "drill": [
+          "rc-step",
+          "rl-step"
+        ]
+      },
+      {
+        "id": "pulse-rc",
+        "title": "RC circuits driven by pulses",
+        "sources": [
+          {
+            "deck": "l06",
+            "page": 39
+          },
+          {
+            "deck": "l06",
+            "page": 40
+          },
+          {
+            "deck": "l06",
+            "page": 41
+          },
+          {
+            "deck": "l06",
+            "page": 42
+          },
+          {
+            "deck": "l06",
+            "page": 43
+          },
+          {
+            "deck": "l06",
+            "page": 44
+          },
+          {
+            "deck": "l06",
+            "page": 45
+          }
+        ],
+        "body": "A rectangular pulse of height U and width T acts like two switch moves: up at t = 0, down at t = T. Use the three-element method twice. The end value of the first part is the start value of the second.\nLong pulse (T ≥ 5τ): uC almost reaches U, then discharges. The resistor voltage uR = ui − uC is a pair of short spikes, +U at the rising edge and −U at the falling edge. Taking the output across R like this gives a differentiator-like circuit.\nShort pulse (T much smaller than τ): uC rises only a little and looks like a slow ramp. Taking the output across C gives an integrator-like circuit.\nRepeated pulses (period 2T, 50 % duty): after a few cycles uC swings between two fixed values U1 and U2. Charging from U1 must end at U2, and discharging from U2 must end at U1:\n$$U_2=U+(U_1-U)\\,e^{-T/\\tau},\\qquad U_1=U_2\\,e^{-T/\\tau}$$\n$$\\Rightarrow\\quad U_2=\\frac{U}{1+e^{-T/\\tau}},\\qquad U_1=\\frac{U\\,e^{-T/\\tau}}{1+e^{-T/\\tau}}$$\nFor T = τ: U2 = 0.731U and U1 = 0.269U. The average stays at U/2.",
+        "check": {
+          "question": "Pulse width T is much longer than τ and the output is taken across R. What does the output look like?",
+          "options": [
+            "A copy of the pulse",
+            "Short positive and negative spikes at the edges",
+            "A slow ramp"
+          ],
+          "answer": 1,
+          "explanation": "uR = ui − uC. uC catches up with the input quickly, so uR is only non-zero just after each edge."
+        },
+        "drill": [
+          "rc-step"
+        ]
+      },
+      {
+        "id": "two-capacitors",
+        "title": "More than one storage element",
+        "sources": [
+          {
+            "deck": "l06",
+            "page": 46
+          },
+          {
+            "deck": "l06",
+            "page": 47
+          },
+          {
+            "deck": "l06",
+            "page": 48
+          },
+          {
+            "deck": "l06",
+            "page": 49
+          },
+          {
+            "deck": "l06",
+            "page": 50
+          },
+          {
+            "deck": "l06",
+            "page": 51
+          },
+          {
+            "deck": "l06",
+            "page": 52
+          },
+          {
+            "deck": "l06",
+            "page": 53
+          },
+          {
+            "deck": "l06",
+            "page": 54
+          },
+          {
+            "deck": "l06",
+            "page": 55
+          },
+          {
+            "deck": "l06",
+            "page": 56
+          },
+          {
+            "deck": "l06",
+            "page": 57
+          },
+          {
+            "deck": "l06",
+            "page": 58
+          }
+        ],
+        "body": "A circuit with two capacitors is still first order if, after switching off the sources, the capacitors combine into one (series or parallel). Then use the three-element method with the combined C.\n$$\\text{series: }\\frac1C=\\frac1{C_1}+\\frac1{C_2},\\qquad\\text{parallel: }C=C_1+C_2$$\nA circuit with R, L and C in one loop is second order and is not solved with this method.\nSpecial case: when the switch connects two capacitors directly (or to an ideal voltage source), their voltages are forced together at once. Then uC does jump and the switching rule does not apply. Use conservation of charge instead: the charge one capacitor loses, the other gains.",
+        "sections": [
+          {
+            "title": "Worked example: sharing charge",
+            "body": "C1 = 1 µF charged to 12 V is connected at t = 0 through R = 1 kΩ to an empty C2 = 2 µF.\nFinal value from conservation of charge: 12 µC = (1 + 2) µF × u(∞), so both end at 4 V.\nThe current flows through C1, R and C2 in series, so the capacitors are in series for τ:\n$$\\tau=R\\,\\frac{C_1C_2}{C_1+C_2}=1\\ \\mathrm{k\\Omega}\\times0.667\\ \\mu\\mathrm F=0.667\\ \\mathrm{ms}$$\n$$u_{C2}(t)=4\\left(1-e^{-t/\\tau}\\right)\\ \\mathrm V,\\qquad u_{C1}(t)=4+8\\,e^{-t/\\tau}\\ \\mathrm V$$\nEnergy before: ½ × 1 µF × 12² = 72 µJ. Energy after: ½ × 3 µF × 4² = 24 µJ. The resistor turns 48 µJ into heat, whatever its value."
+          }
+        ],
+        "check": {
+          "question": "Which circuit can be solved with the three-element method?",
+          "options": [
+            "Two capacitors in parallel, charged through one resistor",
+            "R, L and C in one series loop"
+          ],
+          "answer": 0,
+          "explanation": "Parallel capacitors combine into one, so the circuit is first order. A series RLC loop is second order."
+        }
+      }
+    ]
+  },
+  {
+    "id": "semiconductors",
+    "title": "Diodes and transistor basics",
+    "subtitle": "L07–L08 · Semiconductor devices",
+    "outcomes": [
+      "Decide whether a diode conducts, then solve with the right model.",
+      "Draw clipped waveforms and check a Zener regulator.",
+      "Find whether a transistor is cut off, amplifying or saturated."
+    ],
+    "topics": [
+      {
+        "id": "pn-junction",
+        "title": "From silicon to the PN junction",
+        "sources": [
+          {
+            "deck": "l07",
+            "page": 3
+          },
+          {
+            "deck": "l07",
+            "page": 4
+          },
+          {
+            "deck": "l07",
+            "page": 5
+          },
+          {
+            "deck": "l07",
+            "page": 6
+          },
+          {
+            "deck": "l07",
+            "page": 7
+          },
+          {
+            "deck": "l07",
+            "page": 8
+          },
+          {
+            "deck": "l07",
+            "page": 9
+          },
+          {
+            "deck": "l07",
+            "page": 10
+          },
+          {
+            "deck": "l07",
+            "page": 11
+          },
+          {
+            "deck": "l07",
+            "page": 12
+          },
+          {
+            "deck": "l07",
+            "page": 13
+          },
+          {
+            "deck": "l07",
+            "page": 14
+          },
+          {
+            "deck": "l07",
+            "page": 15
+          },
+          {
+            "deck": "l07",
+            "page": 16
+          },
+          {
+            "deck": "l07",
+            "page": 17
+          },
+          {
+            "deck": "l07",
+            "page": 18
+          },
+          {
+            "deck": "l07",
+            "page": 19
+          },
+          {
+            "deck": "l07",
+            "page": 20
+          },
+          {
+            "deck": "l07",
+            "page": 21
+          },
+          {
+            "deck": "l07",
+            "page": 22
+          },
+          {
+            "deck": "l07",
+            "page": 23
+          },
+          {
+            "deck": "l07",
+            "page": 24
+          },
+          {
+            "deck": "l07",
+            "page": 25
+          },
+          {
+            "deck": "l07",
+            "page": 26
+          },
+          {
+            "deck": "l07",
+            "page": 27
+          }
+        ],
+        "body": "Pure (intrinsic) silicon conducts poorly. At room temperature only a few electrons break free, each leaving a hole behind. A hole acts like a moving positive charge.\nDoping changes this. A little phosphorus (5 valence electrons) gives N-type silicon: the majority carriers are electrons. A little boron (3 valence electrons) gives P-type: the majority carriers are holes. Both types are still electrically neutral overall.\nWhere P meets N, carriers diffuse across and leave a thin region with no free carriers: the depletion (space-charge) region. Its built-in electric field stops further diffusion.\nForward bias (P side more positive) narrows that region and a large current flows. Reverse bias widens it and only a tiny leakage current flows (µA or less), carried by minority carriers. This one-way behaviour is what a diode does.\nA diode is a PN junction in a package. The anode is the P side, the cathode the N side. The arrow in the symbol points in the forward current direction.",
+        "check": {
+          "question": "Which statement is true?",
+          "options": [
+            "N-type silicon has an overall negative charge",
+            "In P-type silicon, holes are the majority carriers",
+            "Reverse bias makes the depletion region thinner"
+          ],
+          "answer": 1,
+          "explanation": "Doping adds carriers but also fixed ions of the opposite charge, so both types stay neutral. Reverse bias widens the depletion region."
+        }
+      },
+      {
+        "id": "diode-models",
+        "title": "Diode models and how to solve a diode circuit",
+        "sources": [
+          {
+            "deck": "l07",
+            "page": 28
+          },
+          {
+            "deck": "l07",
+            "page": 29
+          },
+          {
+            "deck": "l07",
+            "page": 30
+          },
+          {
+            "deck": "l07",
+            "page": 31
+          }
+        ],
+        "body": "The real curve: almost no current below the dead-zone voltage (about 0.5 V for silicon), then the current rises steeply. While it conducts, the voltage stays near 0.6–0.7 V.\nThe course uses two models. Ideal diode: on = short circuit (0 V), off = open circuit. Silicon diode, the default when a question just says “diode”: on = 0.7 V drop, off = open circuit.\nStatic resistance RD = UD/ID describes one operating point. Dynamic resistance rD = ΔuD/ΔiD is the slope of the curve there. It is much smaller and is used for small signals.\nMethod, every time:\n1. Take the diode out and find the voltage that would appear from anode to cathode. A Thévenin equivalent on each side makes this quick.\n2. If it is above the drop (0 V ideal, 0.7 V silicon), the diode conducts: put the drop back in and solve. Otherwise the diode is off and carries no current.\n3. Check: a conducting diode needs ID > 0; an off diode needs UD below the drop.\nWith several diodes, the one with the largest forward voltage turns on first. Then check the others again.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "Left: a 9 V source with 3 kΩ on top and 6 kΩ to ground. Right: a 6 V source with 1 kΩ on top and 1 kΩ to ground. A silicon diode joins the two midpoints, anode on the left.\nWithout the diode: left midpoint 9 × 6/9 = 6 V behind 3 ∥ 6 = 2 kΩ; right midpoint 6 × 1/2 = 3 V behind 1 ∥ 1 = 0.5 kΩ.\nAnode-to-cathode voltage = 6 − 3 = 3 V > 0.7 V, so the diode conducts:\n$$I_D=\\frac{6-3-0.7}{2+0.5}\\ \\mathrm{mA}=0.92\\ \\mathrm{mA},\\qquad R_D=\\frac{0.7\\ \\mathrm V}{0.92\\ \\mathrm{mA}}=761\\ \\Omega$$\nNode voltages: left = 6 − 2 × 0.92 = 4.16 V, right = 3 + 0.5 × 0.92 = 3.46 V. Their difference is 0.70 V, as it must be.\nWith an ideal diode instead: ID = 3/2.5 = 1.2 mA."
+          }
+        ],
+        "check": {
+          "question": "With the diode removed, its anode would be 0.4 V above its cathode. It is a silicon diode. What happens?",
+          "options": [
+            "It conducts with 0.4 V across it",
+            "It is off: no current",
+            "It conducts with 0.7 V across it"
+          ],
+          "answer": 1,
+          "explanation": "0.4 V is below the 0.7 V needed. The diode stays off and the 0.4 V simply appears across it."
+        },
+        "drill": [
+          "diode-dc"
+        ]
+      },
+      {
+        "id": "diode-waveforms",
+        "title": "Diodes that shape a sine wave",
+        "sources": [
+          {
+            "deck": "l07",
+            "page": 32
+          },
+          {
+            "deck": "l07",
+            "page": 33
+          }
+        ],
+        "body": "With a sine input, solve the circuit twice: once with the diode on, once with it off. It switches where the diode voltage crosses its drop.\nHalf-wave rectifier: source, diode and load in series. With an ideal diode the load gets the positive half-waves and 0 V during the negative half. With a silicon diode each peak is 0.7 V lower.\nClipper (limiter): series resistor R, then a diode and a reference source US from the output to ground, anode at the output. While ui < US + UD the diode is off, no current flows in R, and uo = ui. Above that, the diode holds the output:\n$$u_o=\\min\\left(u_i,\\;U_S+U_D\\right)$$\nTurn the diode round (cathode at the output, anode to US) and it clips the bottom instead: uo = max(ui, US − UD).\nTwo diodes facing opposite ways clip both peaks. Two Zener diodes back to back do the same at ±UZ.\nThe diode turns on when Um sin θ = US + UD:\n$$\\theta_1=\\arcsin\\frac{U_S+U_D}{U_m},\\qquad \\theta_2=180^\\circ-\\theta_1$$",
+        "experiment": "clipper",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "ui = 10 sin ωt V and US = 5 V.\nIdeal diode: uo = min(ui, 5 V). The diode conducts from θ1 = arcsin 0.5 = 30° to 150°, one third of each period.\nSilicon diode: the clip level is 5.7 V, and the diode conducts from arcsin 0.57 = 34.75° to 145.25°."
+          }
+        ],
+        "check": {
+          "question": "A silicon diode clipper has US = 3 V (anode at the output). At what level is the top of the sine clipped?",
+          "options": [
+            "3 V",
+            "3.7 V",
+            "2.3 V"
+          ],
+          "answer": 1,
+          "explanation": "The diode needs 0.7 V across it, so the output can rise to US + 0.7 V = 3.7 V before it is held."
+        },
+        "drill": [
+          "clipper"
+        ]
+      },
+      {
+        "id": "zener",
+        "title": "Zener diodes hold a voltage",
+        "sources": [
+          {
+            "deck": "l07",
+            "page": 34
+          },
+          {
+            "deck": "l07",
+            "page": 35
+          }
+        ],
+        "body": "A Zener diode is made to work in reverse breakdown. There its voltage stays almost constant at UZ while its current IZ changes a lot. Forward, it behaves like an ordinary diode.\nIt regulates only while IZmin < IZ < IZmax. Below IZmin it leaves breakdown; above IZmax it overheats.\nRegulator: series resistor R from the input Uin, then the Zener and the load RL in parallel. While the Zener is in breakdown, uo = UZ and:\n$$I_R=\\frac{U_{in}-U_Z}{R},\\qquad I_L=\\frac{U_Z}{R_L},\\qquad I_Z=I_R-I_L$$\nA smaller RL takes more current and leaves less for the Zener. The smallest allowed load is where IZ falls to IZmin:\n$$R_{L,\\min}=\\frac{U_Z}{I_R-I_{Z\\min}}$$\nFirst check that the Zener really breaks down: without it, the divider would give Uin·RL/(R + RL). That must be above UZ.",
+        "experiment": "zener",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "UZ = 6 V, Uin = 10 V, R = 200 Ω, IZmin = 5 mA, IZmax = 25 mA.\nIR = (10 − 6)/200 = 20 mA. With RL = 1 kΩ: IL = 6 mA, so IZ = 14 mA, inside the window. The output is held at 6 V.\n$$R_{L,\\min}=\\frac{6\\ \\mathrm V}{20-5\\ \\mathrm{mA}}=400\\ \\Omega$$\nWith no load at all, IZ = 20 mA < 25 mA, so an open output is safe too."
+          }
+        ],
+        "check": {
+          "question": "The load resistance is lowered (more load current). What happens to IZ?",
+          "options": [
+            "It rises",
+            "It falls",
+            "It stays the same"
+          ],
+          "answer": 1,
+          "explanation": "IR is fixed by Uin, UZ and R. More of it goes to the load, so less is left for the Zener."
+        },
+        "drill": [
+          "zener"
+        ]
+      },
+      {
+        "id": "bjt-regions",
+        "title": "The transistor and its three regions",
+        "sources": [
+          {
+            "deck": "l07",
+            "page": 40
+          },
+          {
+            "deck": "l07",
+            "page": 41
+          },
+          {
+            "deck": "l07",
+            "page": 42
+          },
+          {
+            "deck": "l07",
+            "page": 43
+          },
+          {
+            "deck": "l07",
+            "page": 44
+          },
+          {
+            "deck": "l07",
+            "page": 45
+          },
+          {
+            "deck": "l07",
+            "page": 46
+          },
+          {
+            "deck": "l07",
+            "page": 47
+          },
+          {
+            "deck": "l07",
+            "page": 48
+          },
+          {
+            "deck": "l07",
+            "page": 49
+          },
+          {
+            "deck": "l07",
+            "page": 50
+          },
+          {
+            "deck": "l07",
+            "page": 51
+          },
+          {
+            "deck": "l07",
+            "page": 52
+          },
+          {
+            "deck": "l07",
+            "page": 53
+          }
+        ],
+        "body": "A bipolar transistor (NPN here) has three terminals: base B, collector C and emitter E. A small base current controls a much larger collector current:\n$$I_E=I_B+I_C,\\qquad I_C=\\beta I_B\\quad\\text{(amplifying region)}$$\nβ is typically 20–100 in course problems. To amplify, the emitter junction must be forward biased and the collector junction reverse biased.\nCut-off: UBE below the dead zone, IB ≈ 0, IC ≈ 0, UCE ≈ UCC. The transistor is an open switch.\nAmplifying (active): IC = βIB and UCE is clearly above the saturation value.\nSaturation: the collector circuit cannot supply βIB. IC stops at about ICS = (UCC − UCE(sat))/RC with UCE(sat) ≈ 0.3 V (some solutions use 0 or 0.2 V). The transistor is a closed switch.\nTest in this order: (1) Is the base drive above 0.7 V? If not: cut-off. (2) IB = (UBB − 0.7)/RB, then βIB. (3) Compare with ICS. Smaller: amplifying, and UCE = UCC − ICRC. Larger: saturated.",
+        "experiment": "bjt-state",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "β = 50, UCC = 12 V, RC = 4 kΩ, RB = 100 kΩ. ICS = (12 − 0.3)/4 = 2.925 mA.\nUBB = 0 V: below 0.7 V, cut-off. UCE = 12 V.\nUBB = 3 V: IB = 2.3 V/100 kΩ = 23 µA, βIB = 1.15 mA < ICS. Amplifying: UCE = 12 − 1.15 × 4 = 7.4 V.\nUBB = 8 V: IB = 73 µA, βIB = 3.65 mA > ICS. Saturated: IC ≈ 2.925 mA, UCE ≈ 0.3 V."
+          }
+        ],
+        "check": {
+          "question": "βIB = 5 mA, but the collector circuit can supply at most 3 mA. Where is the transistor?",
+          "options": [
+            "Amplifying region",
+            "Saturation",
+            "Cut-off"
+          ],
+          "answer": 1,
+          "explanation": "The transistor wants more current than RC allows, so UCE collapses to about 0.3 V and IC ≈ 3 mA. IC = βIB no longer holds."
+        },
+        "drill": [
+          "bjt-state"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amplifiers",
+    "title": "Transistor amplifiers",
+    "subtitle": "L09–L11 · Amplifier circuits",
+    "outcomes": [
+      "Find the Q-point from the DC circuit.",
+      "Use rbe and the small-signal model for Au, ri and ro.",
+      "Analyse divider bias, emitter followers and two-stage amplifiers."
+    ],
+    "topics": [
+      {
+        "id": "amp-basics",
+        "title": "What an amplifier must do",
+        "sources": [
+          {
+            "deck": "l09",
+            "page": 3
+          },
+          {
+            "deck": "l09",
+            "page": 4
+          },
+          {
+            "deck": "l09",
+            "page": 5
+          },
+          {
+            "deck": "l09",
+            "page": 6
+          },
+          {
+            "deck": "l09",
+            "page": 7
+          },
+          {
+            "deck": "l09",
+            "page": 8
+          },
+          {
+            "deck": "l09",
+            "page": 9
+          },
+          {
+            "deck": "l09",
+            "page": 10
+          },
+          {
+            "deck": "l09",
+            "page": 11
+          },
+          {
+            "deck": "l09",
+            "page": 12
+          },
+          {
+            "deck": "l09",
+            "page": 13
+          },
+          {
+            "deck": "l09",
+            "page": 14
+          },
+          {
+            "deck": "l09",
+            "page": 15
+          },
+          {
+            "deck": "l09",
+            "page": 16
+          },
+          {
+            "deck": "l09",
+            "page": 17
+          },
+          {
+            "deck": "l09",
+            "page": 18
+          },
+          {
+            "deck": "l09",
+            "page": 19
+          },
+          {
+            "deck": "l09",
+            "page": 20
+          },
+          {
+            "deck": "l09",
+            "page": 21
+          }
+        ],
+        "body": "An amplifier makes a small changing signal larger. Seen from outside it has an input port (ui) and an output port (uo).\nThree numbers describe it. Voltage gain Au = uo/ui; a minus sign means the output is inverted (180° phase shift). Input resistance ri: what the signal source sees. Output resistance ro: the Thévenin resistance seen by the load.\nA source with internal resistance RS only delivers part of its voltage, so a large ri is better:\n$$A_{us}=\\frac{u_o}{u_S}=A_u\\,\\frac{r_i}{R_S+r_i}$$\nA small ro keeps the output steady when the load changes.\nNotation: UBE is the DC (quiescent) value, ube the AC part, and uBE = UBE + ube the total.\nEvery amplifier problem has two separate steps. DC: capacitors open; find the quiescent point Q = (IB, IC, UCE). AC: capacitors and DC supplies shorted; replace the transistor by its small-signal model; find Au, ri and ro. Do not mix the two.",
+        "check": {
+          "question": "When you draw the AC circuit, what happens to the DC supply UCC?",
+          "options": [
+            "It stays as a source",
+            "It becomes a short to ground",
+            "It becomes an open circuit"
+          ],
+          "answer": 1,
+          "explanation": "A constant voltage has no AC part, so for the signal it is a short to ground. That is why RC and RB end at ground in the AC circuit."
+        }
+      },
+      {
+        "id": "fixed-bias",
+        "title": "Common-emitter amplifier: the Q-point",
+        "sources": [
+          {
+            "deck": "l09",
+            "page": 22
+          },
+          {
+            "deck": "l09",
+            "page": 23
+          },
+          {
+            "deck": "l09",
+            "page": 24
+          },
+          {
+            "deck": "l09",
+            "page": 25
+          },
+          {
+            "deck": "l09",
+            "page": 26
+          },
+          {
+            "deck": "l09",
+            "page": 36
+          },
+          {
+            "deck": "l09",
+            "page": 37
+          },
+          {
+            "deck": "l09",
+            "page": 38
+          },
+          {
+            "deck": "l09",
+            "page": 39
+          },
+          {
+            "deck": "l09",
+            "page": 40
+          },
+          {
+            "deck": "l09",
+            "page": 41
+          },
+          {
+            "deck": "l09",
+            "page": 42
+          },
+          {
+            "deck": "l09",
+            "page": 43
+          },
+          {
+            "deck": "l09",
+            "page": 44
+          },
+          {
+            "deck": "l09",
+            "page": 45
+          }
+        ],
+        "body": "The basic common-emitter amplifier: RB from UCC to the base sets the base current; RC from UCC to the collector turns current changes into voltage changes; C1 and C2 pass the signal but block DC.\nDC circuit (capacitors open):\n$$I_B=\\frac{U_{CC}-U_{BE}}{R_B},\\qquad I_C=\\beta I_B,\\qquad U_{CE}=U_{CC}-I_CR_C$$\nDraw UCE = UCC − ICRC on the output characteristics: the DC load line, from (0, UCC/RC) to (UCC, 0). Q sits on it.\nThe signal moves the operating point up and down the line around Q. A load RL makes the AC line steeper, so the output swing gets smaller. Q should be near the middle for the largest undistorted output.\nQ too high (large IC, small UCE): the transistor saturates and the bottom of uo goes flat. This is saturation distortion.\nQ too low (small IC): it cuts off and the top of uo goes flat. This is cut-off distortion.\nEven a good Q clips both halves if the input is too large.",
+        "experiment": "q-point",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "UCC = 12 V, RB = 300 kΩ, RC = 3 kΩ, β = 50.\n$$I_B=\\frac{12-0.7}{300\\ \\mathrm{k\\Omega}}=37.7\\ \\mu\\mathrm A,\\quad I_C=1.883\\ \\mathrm{mA},\\quad U_{CE}=12-1.883\\times3=6.35\\ \\mathrm V$$\nThat is near the middle of the 0–12 V load line.\nTo raise UCE to 9 V: IC = (12 − 9)/3 = 1 mA, IB = 20 µA, so RB = 11.3 V / 20 µA = 565 kΩ."
+          }
+        ],
+        "check": {
+          "question": "uo is flat at the bottom (its most negative part). Which distortion is it?",
+          "options": [
+            "Saturation distortion: Q too high",
+            "Cut-off distortion: Q too low"
+          ],
+          "answer": 0,
+          "explanation": "The bottom of uo is where UCE is smallest, so the transistor has run into saturation. Increase RB to lower Q."
+        },
+        "drill": [
+          "fixed-bias"
+        ]
+      },
+      {
+        "id": "small-signal",
+        "title": "Small-signal model: gain, ri and ro",
+        "sources": [
+          {
+            "deck": "l09",
+            "page": 27
+          },
+          {
+            "deck": "l09",
+            "page": 28
+          },
+          {
+            "deck": "l09",
+            "page": 29
+          },
+          {
+            "deck": "l09",
+            "page": 30
+          },
+          {
+            "deck": "l09",
+            "page": 31
+          },
+          {
+            "deck": "l09",
+            "page": 32
+          },
+          {
+            "deck": "l09",
+            "page": 33
+          },
+          {
+            "deck": "l09",
+            "page": 34
+          },
+          {
+            "deck": "l09",
+            "page": 35
+          }
+        ],
+        "body": "For small signals around Q, the base–emitter junction acts like a resistor rbe, and the collector like a current source βib controlled by the base current. Course formula:\n$$r_{be}=300\\ \\Omega+(1+\\beta)\\,\\frac{26\\ \\mathrm{mV}}{I_E}$$\nPut IE (at Q) in mA to get the second term in Ω. A larger bias current gives a smaller rbe.\nAC circuit of the common-emitter stage: C1, C2 and UCC become shorts. RB goes from base to ground; RC and RL from collector to ground. Then:\n$$A_u=-\\frac{\\beta R_L'}{r_{be}},\\quad R_L'=R_C\\parallel R_L,\\qquad r_i=R_B\\parallel r_{be}\\approx r_{be},\\qquad r_o=R_C$$\nWithout a load use RC instead of RL′. A load lowers the gain. ro never includes RL.\nFor any circuit, find ri or ro the same way: switch off independent sources, keep controlled sources, apply a test voltage u, find the current i, and take u/i. For ro, short the input source first.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "Continue the example above (RB = 300 kΩ, RC = 3 kΩ, β = 50), with RL = 3 kΩ.\n$$I_E=51\\times37.7\\ \\mu\\mathrm A=1.921\\ \\mathrm{mA},\\qquad r_{be}=300+51\\times\\frac{26}{1.921}=990\\ \\Omega$$\n$$R_L'=1.5\\ \\mathrm{k\\Omega},\\qquad A_u=-\\frac{50\\times1500}{990}=-75.7$$\nWithout the load, Au = −151.5. Input resistance ri = 300 kΩ ∥ 990 Ω = 987 Ω; output resistance ro = 3 kΩ."
+          }
+        ],
+        "check": {
+          "question": "IE doubles. What happens to rbe?",
+          "options": [
+            "It doubles",
+            "Its 26 mV part halves",
+            "Nothing"
+          ],
+          "answer": 1,
+          "explanation": "The (1 + β)·26 mV/IE part is inversely proportional to IE. The 300 Ω part stays."
+        },
+        "drill": [
+          "fixed-bias"
+        ]
+      },
+      {
+        "id": "divider-bias",
+        "title": "Stable Q-point: voltage-divider bias",
+        "sources": [
+          {
+            "deck": "l10",
+            "page": 3
+          },
+          {
+            "deck": "l10",
+            "page": 4
+          },
+          {
+            "deck": "l10",
+            "page": 5
+          },
+          {
+            "deck": "l10",
+            "page": 6
+          },
+          {
+            "deck": "l10",
+            "page": 7
+          },
+          {
+            "deck": "l10",
+            "page": 8
+          },
+          {
+            "deck": "l10",
+            "page": 9
+          },
+          {
+            "deck": "l10",
+            "page": 10
+          },
+          {
+            "deck": "l10",
+            "page": 11
+          },
+          {
+            "deck": "l10",
+            "page": 12
+          },
+          {
+            "deck": "l10",
+            "page": 13
+          },
+          {
+            "deck": "l10",
+            "page": 14
+          },
+          {
+            "deck": "l10",
+            "page": 15
+          },
+          {
+            "deck": "l10",
+            "page": 16
+          },
+          {
+            "deck": "l10",
+            "page": 17
+          },
+          {
+            "deck": "l10",
+            "page": 18
+          },
+          {
+            "deck": "l10",
+            "page": 19
+          },
+          {
+            "deck": "l10",
+            "page": 20
+          },
+          {
+            "deck": "l10",
+            "page": 21
+          }
+        ],
+        "body": "Temperature changes UBE, β and leakage, so a fixed-bias Q-point drifts. Divider bias fixes the base voltage instead of the base current. An emitter resistor RE adds DC negative feedback: if IC rises, UE rises, UBE falls and IC is pulled back.\nEstimate, assuming the base current is much smaller than the divider current:\n$$V_B\\approx U_{CC}\\frac{R_{B2}}{R_{B1}+R_{B2}},\\qquad I_C\\approx I_E=\\frac{V_B-U_{BE}}{R_E},\\qquad U_{CE}\\approx U_{CC}-I_C(R_C+R_E)$$\nA more exact method replaces the divider by its Thévenin equivalent: IB = (VTh − UBE)/[RTh + (1 + β)RE]. Use it when the question asks for it or when the divider resistors are large.\nAC with RE bypassed by the capacitor CE: same as before, with RB1 ∥ RB2 instead of RB:\n$$A_u=-\\frac{\\beta R_L'}{r_{be}},\\qquad r_i=R_{B1}\\parallel R_{B2}\\parallel r_{be},\\qquad r_o=R_C$$\nIf part of the emitter resistance, RF, is not bypassed, it stays in the AC circuit. The gain drops but becomes steadier, and ri rises:\n$$A_u=-\\frac{\\beta R_L'}{r_{be}+(1+\\beta)R_F},\\qquad r_i=R_{B1}\\parallel R_{B2}\\parallel\\big[r_{be}+(1+\\beta)R_F\\big]$$\nFor the Q-point, RF and RE are simply in series.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "UCC = 12 V, RB1 = 60 kΩ, RB2 = 20 kΩ, RC = 3 kΩ, RE = 2 kΩ (bypassed), RL = 6 kΩ, β = 50.\nVB = 12 × 20/80 = 3 V. IE = (3 − 0.7)/2 = 1.15 mA ≈ IC. UCE ≈ 12 − 1.15 × (3 + 2) = 6.25 V.\n$$r_{be}=300+51\\times\\frac{26}{1.15}=1453\\ \\Omega,\\qquad R_L'=3\\parallel6=2\\ \\mathrm{k\\Omega}$$\n$$A_u=-\\frac{50\\times2000}{1453}=-68.8,\\qquad r_i=60\\parallel20\\parallel1.453=1.325\\ \\mathrm{k\\Omega},\\qquad r_o=3\\ \\mathrm{k\\Omega}$$\nNow leave 200 Ω of the emitter resistance unbypassed (the Q-point is unchanged if the total stays 2 kΩ):\n$$A_u=-\\frac{100\\,000}{1453+51\\times200}=-8.58,\\qquad r_i=15\\parallel11.65=6.56\\ \\mathrm{k\\Omega}$$"
+          }
+        ],
+        "check": {
+          "question": "What does the bypass capacitor CE do to the gain?",
+          "options": [
+            "Raises it: RE disappears from the AC circuit",
+            "Lowers it",
+            "Nothing: capacitors are open for AC"
+          ],
+          "answer": 0,
+          "explanation": "For AC, CE shorts RE, so the emitter is at AC ground and the full gain −βRL′/rbe is available."
+        },
+        "drill": [
+          "divider-bias"
+        ]
+      },
+      {
+        "id": "emitter-follower",
+        "title": "Emitter follower (common collector)",
+        "sources": [
+          {
+            "deck": "l10",
+            "page": 22
+          },
+          {
+            "deck": "l10",
+            "page": 23
+          },
+          {
+            "deck": "l10",
+            "page": 24
+          },
+          {
+            "deck": "l10",
+            "page": 25
+          },
+          {
+            "deck": "l10",
+            "page": 26
+          },
+          {
+            "deck": "l10",
+            "page": 27
+          },
+          {
+            "deck": "l10",
+            "page": 28
+          }
+        ],
+        "body": "Take the output from the emitter instead of the collector. The collector goes straight to UCC, which is AC ground, so this is the common-collector circuit.\nDC: IB = (UCC − UBE)/[RB + (1 + β)RE], IE = (1 + β)IB, UCE = UCC − IERE.\nAC, with RL′ = RE ∥ RL:\n$$A_u=\\frac{(1+\\beta)R_L'}{r_{be}+(1+\\beta)R_L'}\\approx1,\\qquad r_i=R_B\\parallel\\big[r_{be}+(1+\\beta)R_L'\\big]$$\n$$r_o=R_E\\parallel\\frac{r_{be}+R_S'}{1+\\beta},\\qquad R_S'=R_S\\parallel R_B$$\nThe gain is just below 1 and positive: the output follows the input. Input resistance is high and output resistance is low (tens of ohms). So it is used as the first stage (it takes little from the source) and as the last stage (it can drive loads).",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "UCC = 12 V, RB = 200 kΩ, RE = 2 kΩ, RL = 2 kΩ, β = 60, RS = 1 kΩ.\n$$I_B=\\frac{11.3}{200+61\\times2}\\ \\mathrm{mA}=35.1\\ \\mu\\mathrm A,\\quad I_E=2.141\\ \\mathrm{mA},\\quad r_{be}=300+61\\times\\frac{26}{2.141}=1041\\ \\Omega$$\nRL′ = 1 kΩ, so Au = 61 000/(1041 + 61 000) = 0.983 and ri = 200 kΩ ∥ 62.04 kΩ = 47.4 kΩ.\nRS′ = 1 ∥ 200 = 0.995 kΩ, so ro = 2 kΩ ∥ (1041 + 995)/61 = 2 kΩ ∥ 33.4 Ω = 32.8 Ω."
+          }
+        ],
+        "check": {
+          "question": "Why use an emitter follower as the last stage?",
+          "options": [
+            "High voltage gain",
+            "Low output resistance",
+            "It inverts the signal"
+          ],
+          "answer": 1,
+          "explanation": "Its gain is only about 1, but its output resistance is tiny, so the output voltage hardly drops when a load is connected."
+        },
+        "drill": [
+          "emitter-follower"
+        ]
+      },
+      {
+        "id": "multistage",
+        "title": "Two stages in a row",
+        "sources": [
+          {
+            "deck": "l10",
+            "page": 31
+          },
+          {
+            "deck": "l10",
+            "page": 32
+          },
+          {
+            "deck": "l10",
+            "page": 33
+          },
+          {
+            "deck": "l10",
+            "page": 34
+          },
+          {
+            "deck": "l10",
+            "page": 35
+          },
+          {
+            "deck": "l10",
+            "page": 36
+          },
+          {
+            "deck": "l10",
+            "page": 37
+          },
+          {
+            "deck": "l10",
+            "page": 38
+          },
+          {
+            "deck": "l10",
+            "page": 39
+          },
+          {
+            "deck": "l10",
+            "page": 40
+          },
+          {
+            "deck": "l10",
+            "page": 41
+          },
+          {
+            "deck": "l10",
+            "page": 42
+          },
+          {
+            "deck": "l10",
+            "page": 43
+          },
+          {
+            "deck": "l10",
+            "page": 44
+          },
+          {
+            "deck": "l11",
+            "page": 3
+          },
+          {
+            "deck": "l11",
+            "page": 4
+          }
+        ],
+        "body": "RC coupling: a capacitor joins the stages, so each stage’s Q-point is found on its own. Direct coupling also passes slow signals and DC, but the Q-points then affect each other and temperature drift is amplified.\nFor the signal, the input resistance of stage 2 is the load of stage 1:\n$$R_{L1}=r_{i2},\\qquad A_u=A_{u1}A_{u2},\\qquad r_i=r_{i1},\\qquad r_o=r_{o2}$$\nA common mistake is to work out Au1 without a load. Stage 1’s gain must use RC1 ∥ ri2.\nTwo inverting stages give a positive total gain.\nThe differential amplifier in L11 (common and differential mode, CMRR) is the input stage of an op-amp. The slides mark it as important but not tested.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "Two copies of the divider-bias stage above (ri = 1.325 kΩ, RC = 3 kΩ, rbe = 1453 Ω, β = 50). The second stage drives a 6 kΩ load.\n$$A_{u1}=-\\frac{50\\times(3\\parallel1.325)\\ \\mathrm{k\\Omega}}{1.453\\ \\mathrm{k\\Omega}}=-31.6,\\qquad A_{u2}=-68.8$$\n$$A_u=(-31.62)(-68.82)\\approx2176$$\nri = 1.325 kΩ (stage 1), ro = 3 kΩ (stage 2)."
+          }
+        ],
+        "check": {
+          "question": "Stage 2 has ri2 = 2 kΩ and stage 1 has RC1 = 2 kΩ. What load resistance does stage 1’s gain use?",
+          "options": [
+            "2 kΩ",
+            "1 kΩ",
+            "4 kΩ"
+          ],
+          "answer": 1,
+          "explanation": "RL1′ = RC1 ∥ ri2 = 2 ∥ 2 = 1 kΩ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "negative-feedback",
+    "title": "Negative feedback",
+    "subtitle": "L12 · Negative feedback",
+    "outcomes": [
+      "Explain why A/(1 + AF) gives a steady gain.",
+      "Name the feedback type: voltage or current, series or shunt.",
+      "Check the polarity and estimate the gain under deep feedback."
+    ],
+    "topics": [
+      {
+        "id": "feedback-idea",
+        "title": "Feeding part of the output back",
+        "sources": [
+          {
+            "deck": "l12",
+            "page": 3
+          },
+          {
+            "deck": "l12",
+            "page": 4
+          },
+          {
+            "deck": "l12",
+            "page": 5
+          },
+          {
+            "deck": "l12",
+            "page": 6
+          },
+          {
+            "deck": "l12",
+            "page": 7
+          },
+          {
+            "deck": "l12",
+            "page": 8
+          },
+          {
+            "deck": "l12",
+            "page": 28
+          },
+          {
+            "deck": "l12",
+            "page": 29
+          }
+        ],
+        "body": "Feedback sends part of the output back to the input. Negative feedback reduces the net input; positive feedback increases it (used in oscillators).\nBlock model: forward gain A, feedback factor F. The net input is xd = xi − xf, with xf = F·xo and xo = A·xd. So:\n$$A_f=\\frac{x_o}{x_i}=\\frac{A}{1+AF}$$\n1 + AF is the feedback depth. When AF is much larger than 1 (deep feedback, the usual case in this course):\n$$A_f\\approx\\frac1F$$\nThe closed-loop gain then depends only on the feedback network, usually two resistors, not on the transistor. That is the point: a change in A hardly changes Af.\n$$\\frac{dA_f}{A_f}=\\frac{1}{1+AF}\\cdot\\frac{dA}{A}$$\nThe price is a smaller gain. The benefits: steadier gain, less distortion, wider bandwidth, and controlled input and output resistance.\nA feedback path that carries DC (no capacitor in the way) stabilises the Q-point, like RE does. A path through a capacitor, or one that a capacitor bypasses for DC, acts only on the signal.",
+        "experiment": "feedback",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "A = 10 000, F = 0.01. The depth is 1 + AF = 101, so Af = 10 000/101 = 99.0.\nIf A drops to 5 000: Af = 5 000/51 = 98.04. A halved, but Af changed by only 1 %."
+          }
+        ],
+        "check": {
+          "question": "Deep negative feedback with F = 0.05. What is the closed-loop gain?",
+          "options": [
+            "About 20",
+            "About 0.05",
+            "Equal to A"
+          ],
+          "answer": 0,
+          "explanation": "Af ≈ 1/F = 1/0.05 = 20."
+        },
+        "drill": [
+          "feedback-gain"
+        ]
+      },
+      {
+        "id": "feedback-types",
+        "title": "Four kinds of negative feedback",
+        "sources": [
+          {
+            "deck": "l12",
+            "page": 9
+          },
+          {
+            "deck": "l12",
+            "page": 10
+          },
+          {
+            "deck": "l12",
+            "page": 11
+          },
+          {
+            "deck": "l12",
+            "page": 12
+          },
+          {
+            "deck": "l12",
+            "page": 13
+          },
+          {
+            "deck": "l12",
+            "page": 14
+          },
+          {
+            "deck": "l12",
+            "page": 15
+          },
+          {
+            "deck": "l12",
+            "page": 16
+          },
+          {
+            "deck": "l12",
+            "page": 17
+          },
+          {
+            "deck": "l12",
+            "page": 30
+          },
+          {
+            "deck": "l12",
+            "page": 31
+          },
+          {
+            "deck": "l12",
+            "page": 32
+          }
+        ],
+        "body": "Two questions name the type.\nAt the output, what is sampled? Imagine shorting the output (uo = 0). If the feedback signal disappears, it is voltage feedback. If it is still there, it is current feedback.\nAt the input, how is it mixed? If the feedback returns to the same input terminal as the signal (both at the base, or both at the op-amp’s − input), currents add at a node: shunt (parallel) feedback. If it returns to a different terminal (signal at the base and feedback at the emitter, or signal at + and feedback at −), voltages subtract in a loop: series feedback.\nThat gives four types: voltage-series, voltage-shunt, current-series and current-shunt.\nEffects: series feedback raises ri, shunt feedback lowers it. Voltage feedback lowers ro (it holds the output voltage steady); current feedback raises ro (it holds the output current steady).",
+        "check": {
+          "question": "The signal goes to the op-amp’s + input. A resistor divider from the output returns to the − input. Which type is it?",
+          "options": [
+            "Voltage-series",
+            "Voltage-shunt",
+            "Current-series"
+          ],
+          "answer": 0,
+          "explanation": "Shorting the output kills the feedback (voltage), and the feedback arrives at a different terminal from the signal (series). This is the non-inverting amplifier."
+        },
+        "drill": [
+          "feedback-type"
+        ]
+      },
+      {
+        "id": "feedback-polarity",
+        "title": "Negative or positive? Instantaneous polarity",
+        "sources": [
+          {
+            "deck": "l12",
+            "page": 18
+          },
+          {
+            "deck": "l12",
+            "page": 19
+          },
+          {
+            "deck": "l12",
+            "page": 20
+          },
+          {
+            "deck": "l12",
+            "page": 21
+          },
+          {
+            "deck": "l12",
+            "page": 22
+          },
+          {
+            "deck": "l12",
+            "page": 23
+          },
+          {
+            "deck": "l12",
+            "page": 24
+          },
+          {
+            "deck": "l12",
+            "page": 25
+          },
+          {
+            "deck": "l12",
+            "page": 26
+          },
+          {
+            "deck": "l12",
+            "page": 27
+          }
+        ],
+        "body": "Pretend the input rises for a moment and mark it ⊕. Follow that change around the loop and see what comes back.\nTransistor rules: base to collector inverts (⊕ at B gives ⊖ at C). Base to emitter keeps the sign (⊕ at B gives ⊕ at E).\nOp-amp rules: the + input keeps the sign at the output; the − input inverts it.\nThen compare at the input. Series feedback (returned to a different terminal): it is negative if the returned signal has the same polarity as the input, because it then reduces ube or the op-amp’s input difference. Shunt feedback (same terminal): it is negative if the returned signal has the opposite polarity.\nCount inversions: two common-emitter stages invert twice, so their output is in phase with the input.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "Two common-emitter stages. RF runs from the output (collector of T2) to the emitter of T1, where Re1 goes to ground. The input is at the base of T1.\nInput ⊕ at B1 → ⊖ at C1 = B2 → ⊕ at C2, the output. RF brings ⊕ back to E1.\nE1 rises while B1 rises, so ube1 gets smaller: negative feedback.\nShorting the output removes the feedback: voltage feedback. Signal at B1, feedback at E1: series. So it is voltage-series negative feedback."
+          }
+        ],
+        "check": {
+          "question": "Same two stages, but RF now goes from the output to the base of T1, where the input also is. Is the feedback negative?",
+          "options": [
+            "Yes",
+            "No, it is positive feedback"
+          ],
+          "answer": 1,
+          "explanation": "The output is ⊕ and returns ⊕ to the same node as the input (shunt). Same polarity at the same node adds to the input: positive feedback."
+        },
+        "drill": [
+          "feedback-type"
+        ]
+      },
+      {
+        "id": "deep-feedback-gain",
+        "title": "Gain under deep feedback",
+        "sources": [
+          {
+            "deck": "l12",
+            "page": 33
+          },
+          {
+            "deck": "l12",
+            "page": 34
+          },
+          {
+            "deck": "l12",
+            "page": 35
+          },
+          {
+            "deck": "l12",
+            "page": 36
+          },
+          {
+            "deck": "l12",
+            "page": 37
+          },
+          {
+            "deck": "l12",
+            "page": 38
+          },
+          {
+            "deck": "l12",
+            "page": 39
+          },
+          {
+            "deck": "l12",
+            "page": 40
+          },
+          {
+            "deck": "l12",
+            "page": 41
+          },
+          {
+            "deck": "l13",
+            "page": 3
+          },
+          {
+            "deck": "l13",
+            "page": 4
+          },
+          {
+            "deck": "l13",
+            "page": 5
+          },
+          {
+            "deck": "l13",
+            "page": 6
+          },
+          {
+            "deck": "l13",
+            "page": 7
+          },
+          {
+            "deck": "l13",
+            "page": 8
+          },
+          {
+            "deck": "l13",
+            "page": 9
+          }
+        ],
+        "body": "With deep feedback the net input is almost zero, so xi ≈ xf. For voltage-series feedback this means ui ≈ uf, and the feedback network is a voltage divider on the output:\n$$u_f=\\frac{R_{e1}}{R_{e1}+R_F}\\,u_o\\quad\\Rightarrow\\quad A_{uf}=\\frac{u_o}{u_i}\\approx1+\\frac{R_F}{R_{e1}}$$\nHere F is a plain voltage ratio, so Auf ≈ 1/F directly. For the other three types F has units (siemens or ohms), so 1/F is not the voltage gain. Write xi ≈ xf in terms of the circuit’s voltages and currents and solve for uo/ui instead.\nPositive feedback gives no such estimate: the gain grows without limit and the circuit oscillates or latches.\nThe non-inverting op-amp amplifier is the same idea: voltage-series feedback with gain 1 + RF/R1.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "RF = 10 kΩ, Re1 = 500 Ω: Auf ≈ 1 + 20 = 21.\nExact value if A = 2000: F = 500/10 500 = 0.0476, so Af = 2000/(1 + 95.2) = 20.78. The estimate is about 1 % high."
+          }
+        ],
+        "check": {
+          "question": "Voltage-series feedback with RF = 9 kΩ and Re1 = 1 kΩ. What is the gain?",
+          "options": [
+            "9",
+            "10",
+            "0.1"
+          ],
+          "answer": 1,
+          "explanation": "Auf ≈ 1 + RF/Re1 = 1 + 9 = 10."
+        },
+        "drill": [
+          "feedback-gain",
+          "feedback-type"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "op-amp-linear",
+    "title": "Op-amps: amplifiers and math circuits",
+    "subtitle": "L13 · Linear applications",
+    "outcomes": [
+      "Use the virtual short and the virtual open.",
+      "Find inverting, non-inverting, summing and difference outputs.",
+      "Find integrator ramps, saturation times and cascaded outputs."
+    ],
+    "topics": [
+      {
+        "id": "ideal-op-amp",
+        "title": "The ideal op-amp: two rules",
+        "sources": [
+          {
+            "deck": "l11",
+            "page": 27
+          },
+          {
+            "deck": "l11",
+            "page": 28
+          },
+          {
+            "deck": "l11",
+            "page": 29
+          },
+          {
+            "deck": "l11",
+            "page": 30
+          },
+          {
+            "deck": "l11",
+            "page": 31
+          },
+          {
+            "deck": "l11",
+            "page": 32
+          },
+          {
+            "deck": "l11",
+            "page": 33
+          },
+          {
+            "deck": "l11",
+            "page": 34
+          },
+          {
+            "deck": "l11",
+            "page": 35
+          },
+          {
+            "deck": "l11",
+            "page": 36
+          },
+          {
+            "deck": "l12",
+            "page": 42
+          },
+          {
+            "deck": "l12",
+            "page": 43
+          },
+          {
+            "deck": "l12",
+            "page": 44
+          },
+          {
+            "deck": "l13",
+            "page": 10
+          },
+          {
+            "deck": "l13",
+            "page": 11
+          }
+        ],
+        "body": "An op-amp has a − (inverting) input, a + (non-inverting) input and one output. Its open-loop gain Ao is huge, 10⁵ or more.\nIdeal model: Ao → ∞, input resistance → ∞, output resistance → 0.\nWithout feedback the output simply saturates: uo = +UOM if u+ > u−, and −UOM if u+ < u−. The linear range is only microvolts wide.\nWith negative feedback (output connected back to the − input) the op-amp works linearly, and two rules hold:\n$$u_+=u_-\\ \\ \\text{(virtual short)},\\qquad i_+=i_-=0\\ \\ \\text{(virtual open)}$$\nThe virtual short is not a real wire: no current flows between the inputs. If + is grounded, the − input also sits at 0 V: a virtual ground.\nBecause ro = 0, the gain does not depend on the load, and you can solve cascaded stages one at a time.\nThe output can never go beyond ±UOM, a little inside the supply voltages.",
+        "check": {
+          "question": "Do the virtual-short rules hold in a comparator with no feedback?",
+          "options": [
+            "Yes, both",
+            "Only i+ = i− = 0",
+            "Neither"
+          ],
+          "answer": 1,
+          "explanation": "The input currents are still zero, but without negative feedback u+ and u− are not forced together; the output just saturates."
+        }
+      },
+      {
+        "id": "inverting-amp",
+        "title": "Inverting and non-inverting amplifiers",
+        "sources": [
+          {
+            "deck": "l13",
+            "page": 12
+          },
+          {
+            "deck": "l13",
+            "page": 13
+          },
+          {
+            "deck": "l13",
+            "page": 14
+          },
+          {
+            "deck": "l13",
+            "page": 15
+          },
+          {
+            "deck": "l13",
+            "page": 16
+          },
+          {
+            "deck": "l13",
+            "page": 17
+          },
+          {
+            "deck": "l13",
+            "page": 18
+          },
+          {
+            "deck": "l13",
+            "page": 19
+          },
+          {
+            "deck": "l13",
+            "page": 20
+          }
+        ],
+        "body": "Inverting amplifier: the input goes through R1 to the − input; RF runs from the output back to the − input; the + input is grounded through RP. The − input is a virtual ground, so the current ui/R1 must all flow through RF:\n$$u_o=-\\frac{R_F}{R_1}\\,u_i,\\qquad r_i=R_1$$\nNon-inverting amplifier: the input goes to +, and RF with R1 divide the output back to the − input:\n$$u_o=\\left(1+\\frac{R_F}{R_1}\\right)u_i,\\qquad r_i\\to\\infty$$\nVoltage follower: RF = 0 (and no R1) gives uo = ui with very high input resistance, a better emitter follower.\nBalance resistor RP = R1 ∥ RF makes both inputs see the same DC resistance. It does not change the ideal gain.\nFeedback types: the inverting amplifier is voltage-shunt, the non-inverting one voltage-series.\nAlways check the answer against ±UOM. If |uo| would be larger, the output sits at the rail.",
+        "experiment": "op-amp",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "R1 = 10 kΩ, RF = 50 kΩ, UOM = 12 V.\nInverting, ui = 0.5 V: uo = −5 × 0.5 = −2.5 V; RP = 10 ∥ 50 = 8.33 kΩ.\nNon-inverting, ui = 0.5 V: uo = 6 × 0.5 = 3 V.\nInverting with ui = 3 V would give −15 V, so the output saturates at −12 V."
+          }
+        ],
+        "check": {
+          "question": "Inverting amplifier, R1 = 2 kΩ, RF = 20 kΩ, ui = −0.3 V. What is uo?",
+          "options": [
+            "−3 V",
+            "3 V",
+            "3.3 V"
+          ],
+          "answer": 1,
+          "explanation": "uo = −(20/2) × (−0.3 V) = +3 V. A negative input gives a positive output."
+        },
+        "drill": [
+          "op-amp-basic"
+        ]
+      },
+      {
+        "id": "summing-difference",
+        "title": "Adding and subtracting signals",
+        "sources": [
+          {
+            "deck": "l13",
+            "page": 21
+          },
+          {
+            "deck": "l13",
+            "page": 22
+          },
+          {
+            "deck": "l13",
+            "page": 23
+          }
+        ],
+        "body": "Inverting summer: each input has its own resistor into the virtual ground. The currents add at the − node and all flow through RF:\n$$u_o=-R_F\\left(\\frac{u_1}{R_1}+\\frac{u_2}{R_2}+\\frac{u_3}{R_3}\\right)$$\nWith equal resistors R, uo = −(RF/R)(u1 + u2 + u3).\nDifference amplifier: u1 through R1 to −, RF from the output to −; u2 through R2 to +, R3 from + to ground. By superposition:\n$$u_o=-\\frac{R_F}{R_1}\\,u_1+\\left(1+\\frac{R_F}{R_1}\\right)\\frac{R_3}{R_2+R_3}\\,u_2$$\nWith R1 = R2 and RF = R3 this becomes uo = (RF/R1)(u2 − u1).\nNon-inverting summer: inputs go to the + side. Find u+ by superposition first, then multiply by (1 + RF/R1).\nGeneral method for any op-amp circuit: find u+ from the + side alone (no current flows into the input), set u− = u+, then write KCL at the − node.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "Difference amplifier with u1 = 1 V, u2 = 2.5 V, R1 = R2 = 10 kΩ, RF = R3 = 30 kΩ: uo = 3 × (2.5 − 1) = 4.5 V.\nCheck with the general method: u+ = 2.5 × 30/40 = 1.875 V = u−. KCL at the − node:\n$$\\frac{1-1.875}{10}=\\frac{1.875-u_o}{30}\\quad\\Rightarrow\\quad u_o=1.875+2.625=4.5\\ \\mathrm V$$"
+          }
+        ],
+        "check": {
+          "question": "Inverting summer with RF = 20 kΩ: 1 V through 10 kΩ and −2 V through 20 kΩ. What is uo?",
+          "options": [
+            "0 V",
+            "−4 V",
+            "−1 V"
+          ],
+          "answer": 0,
+          "explanation": "uo = −20 × (1/10 − 2/20) = −20 × (0.1 − 0.1) = 0 V. The two input currents cancel."
+        },
+        "drill": [
+          "summer",
+          "op-amp-cascade"
+        ]
+      },
+      {
+        "id": "integrator",
+        "title": "The integrator",
+        "sources": [
+          {
+            "deck": "l13",
+            "page": 24
+          },
+          {
+            "deck": "l13",
+            "page": 25
+          },
+          {
+            "deck": "l13",
+            "page": 26
+          },
+          {
+            "deck": "l13",
+            "page": 27
+          }
+        ],
+        "body": "Replace RF by a capacitor CF. The − input is still a virtual ground, so the input current ui/R charges the capacitor, and uo = −uC:\n$$u_o(t)=u_o(0)-\\frac{1}{RC_F}\\int_0^t u_i\\,dt$$\nConstant input U: the output is a straight ramp with slope −U/(RCF). It keeps going until it hits the rail. Starting from 0, the time to reach the rail is:\n$$T_M=\\frac{U_{OM}\\,RC_F}{|U|}$$\nPiecewise input (steps, square waves): work one interval at a time. The end value of one ramp is the start value of the next.\nA square-wave input gives a triangle-wave output. Swapping R and C gives a differentiator, uo = −RC·dui/dt.\nBalance resistor: RP = R.",
+        "experiment": "integrator",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "R = 50 kΩ, CF = 0.2 µF (RC = 10 ms), UOM = 10 V, uo(0) = 0.\nui = +2 V for 0–20 ms: slope −0.2 V/ms, so uo(20 ms) = −4 V.\nui = −1 V for 20–60 ms: slope +0.1 V/ms, so uo(60 ms) = −4 + 4 = 0 V.\nWith a constant 2 V the output would reach −10 V after TM = 10 × 10 ms / 2 = 50 ms."
+          }
+        ],
+        "check": {
+          "question": "An integrator gets a constant positive input. The output…",
+          "options": [
+            "stays constant",
+            "ramps down until it saturates",
+            "ramps up forever"
+          ],
+          "answer": 1,
+          "explanation": "The slope is −U/RC, negative for a positive input, and the ramp stops at −UOM."
+        },
+        "drill": [
+          "integrator"
+        ]
+      },
+      {
+        "id": "cascade-limiter",
+        "title": "Cascades and output limiters",
+        "sources": [
+          {
+            "deck": "l13",
+            "page": 28
+          },
+          {
+            "deck": "l13",
+            "page": 29
+          },
+          {
+            "deck": "l13",
+            "page": 30
+          },
+          {
+            "deck": "l13",
+            "page": 31
+          },
+          {
+            "deck": "l14",
+            "page": 3
+          },
+          {
+            "deck": "l14",
+            "page": 4
+          }
+        ],
+        "body": "Ideal op-amps have zero output resistance, so stages do not load each other. Solve stage 1, use its output as an input to stage 2, and so on.\nA typical exam chain: a follower or non-inverting stage feeding a difference or summing stage. Write each stage’s output as a number before moving on, and check each one for saturation.\nLimiter: two Zener diodes back to back across the output (with a series resistor) or across RF. While |uo| is below UZ the Zeners do nothing and the circuit is linear. Once |uo| reaches UZ (ignoring the forward drop), the output stays at ±UZ.\nSo the transfer characteristic is a sloped line between −UZ and +UZ and flat outside.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "Stage 1 is non-inverting with gain 1 + 20/10 = 3 and input u1 = 0.5 V, so uo1 = 1.5 V.\nStage 2 is an inverting summer with RF = 20 kΩ: uo1 through 10 kΩ and u2 = −1 V through 20 kΩ.\n$$u_o=-20\\left(\\frac{1.5}{10}+\\frac{-1}{20}\\right)=-2\\ \\mathrm V$$\nWith ±3 V Zeners at stage 2’s output and u1 = 1.5 V: the linear result would be −20 × (4.5/10 − 0.05) = −8 V, so the output is limited to −3 V."
+          }
+        ],
+        "check": {
+          "question": "Back-to-back 5 V Zeners limit an inverting stage with gain −4. The input is 2 V. What is uo?",
+          "options": [
+            "−8 V",
+            "−5 V",
+            "5 V"
+          ],
+          "answer": 1,
+          "explanation": "The linear answer −8 V is beyond the 5 V limit, so the output stops at −5 V."
+        },
+        "drill": [
+          "op-amp-cascade"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "op-amp-nonlinear",
+    "title": "Comparators and waveform generators",
+    "subtitle": "L14 · Non-linear applications",
+    "outcomes": [
+      "Draw comparator outputs for a given input.",
+      "Find the two thresholds of a hysteresis comparator.",
+      "Explain the square-wave generator and the oscillation conditions."
+    ],
+    "topics": [
+      {
+        "id": "comparator",
+        "title": "Voltage comparators",
+        "sources": [
+          {
+            "deck": "l14",
+            "page": 5
+          },
+          {
+            "deck": "l14",
+            "page": 6
+          },
+          {
+            "deck": "l14",
+            "page": 7
+          },
+          {
+            "deck": "l14",
+            "page": 18
+          },
+          {
+            "deck": "l14",
+            "page": 20
+          },
+          {
+            "deck": "l14",
+            "page": 27
+          },
+          {
+            "deck": "l14",
+            "page": 28
+          },
+          {
+            "deck": "l14",
+            "page": 29
+          }
+        ],
+        "body": "Without negative feedback the op-amp is non-linear: its output sits at +UOM or −UOM. The virtual short no longer holds, but the input currents are still zero.\nSingle-threshold comparator: a reference UR at one input, the signal ui at the other. Signal at +: uo = +UOM when ui > UR and −UOM when ui < UR. Signal at −: the other way round.\nWith UR = 0 it is a zero-crossing comparator. It turns a sine wave into a square wave of the same frequency.\nBack-to-back Zeners at the output often set the levels to ±UZ instead of ±UOM.\nWeak point: a noisy signal near UR crosses it many times and the output chatters. Hysteresis fixes this.",
+        "check": {
+          "question": "Signal at the − input, UR = 2 V at the + input, ui = 3 V. What is the output?",
+          "options": [
+            "+UOM",
+            "−UOM",
+            "3 V"
+          ],
+          "answer": 1,
+          "explanation": "u− = 3 V is above u+ = 2 V, so the output goes to the negative rail."
+        },
+        "drill": [
+          "schmitt"
+        ]
+      },
+      {
+        "id": "hysteresis",
+        "title": "Hysteresis (Schmitt) comparator",
+        "sources": [
+          {
+            "deck": "l14",
+            "page": 8
+          },
+          {
+            "deck": "l14",
+            "page": 9
+          },
+          {
+            "deck": "l14",
+            "page": 10
+          },
+          {
+            "deck": "l14",
+            "page": 11
+          },
+          {
+            "deck": "l14",
+            "page": 14
+          },
+          {
+            "deck": "l14",
+            "page": 15
+          },
+          {
+            "deck": "l14",
+            "page": 16
+          },
+          {
+            "deck": "l14",
+            "page": 17
+          }
+        ],
+        "body": "Inverting hysteresis comparator: ui goes to the − input. R2 connects the output to the + input (positive feedback), and R1 connects the + input to the reference UR (or to ground when UR = 0). So the + input depends on the output:\n$$u_+=\\frac{R_1}{R_1+R_2}\\,u_o+\\frac{R_2}{R_1+R_2}\\,U_R$$\nThat gives two thresholds, one for each output state:\n$$U_{TH}=\\frac{R_1}{R_1+R_2}U_{OM}+\\frac{R_2}{R_1+R_2}U_R,\\qquad U_{TL}=-\\frac{R_1}{R_1+R_2}U_{OM}+\\frac{R_2}{R_1+R_2}U_R$$\nWhile uo = +UOM, the output flips to −UOM only when ui rises above UTH. While uo = −UOM, it flips back only when ui falls below UTL. Between the thresholds the output keeps its last state, so small noise does nothing.\nHysteresis width: ΔU = UTH − UTL = 2R1·UOM/(R1 + R2). The reference only shifts both thresholds together.\nIf Zeners set the output to ±UZ, use UZ instead of UOM.",
+        "experiment": "schmitt",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "R1 = 10 kΩ, R2 = 20 kΩ, UOM = 12 V, UR = 0: UTH = 12/3 = 4 V and UTL = −4 V.\nWith UR = 6 V both thresholds move up by 6 × 20/30 = 4 V: UTH = 8 V and UTL = 0 V."
+          }
+        ],
+        "check": {
+          "question": "The output is +UOM. UTH = 4 V, UTL = −4 V. ui rises from −6 V to 3 V. What does the output do?",
+          "options": [
+            "Stays at +UOM",
+            "Switches to −UOM at 0 V"
+          ],
+          "answer": 0,
+          "explanation": "With the output high, only ui > UTH = 4 V can switch it. 3 V is not enough."
+        },
+        "drill": [
+          "schmitt"
+        ]
+      },
+      {
+        "id": "noninverting-hysteresis",
+        "title": "Hysteresis with the signal at the + input",
+        "sources": [
+          {
+            "deck": "l14",
+            "page": 12
+          },
+          {
+            "deck": "l14",
+            "page": 13
+          }
+        ],
+        "body": "Non-inverting version: the − input gets the reference UR (0 V here), ui goes through R1 to the + input, and R2 joins the + input to the output.\nThe + input mixes ui and uo:\n$$u_+=\\frac{R_2}{R_1+R_2}\\,u_i+\\frac{R_1}{R_1+R_2}\\,u_o$$\nThe output switches when u+ crosses UR. With UR = 0:\n$$U_{TH}=\\frac{R_1}{R_2}\\,U_{OM},\\qquad U_{TL}=-\\frac{R_1}{R_2}\\,U_{OM}$$\nNow the output goes high when ui rises above UTH and low when ui falls below UTL: the loop runs the other way round compared with the inverting version.\nWith a general reference UR, set u+ = UR and solve for ui with uo = ∓UOM: UTH = (1 + R1/R2)UR + (R1/R2)UOM and UTL = (1 + R1/R2)UR − (R1/R2)UOM.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "R1 = 10 kΩ, R2 = 40 kΩ, UOM = 12 V, UR = 0: the thresholds are ±12/4 = ±3 V.\nWith UR = 1 V: UTH = 1.25 + 3 = 4.25 V and UTL = 1.25 − 3 = −1.75 V."
+          }
+        ],
+        "check": {
+          "question": "Which way does the non-inverting hysteresis comparator switch?",
+          "options": [
+            "High when ui rises above UTH",
+            "Low when ui rises above UTH"
+          ],
+          "answer": 0,
+          "explanation": "The signal is at the + side, so a large positive ui drives the output high."
+        },
+        "drill": [
+          "schmitt"
+        ]
+      },
+      {
+        "id": "square-wave",
+        "title": "Square-wave generator",
+        "sources": [
+          {
+            "deck": "l14",
+            "page": 21
+          },
+          {
+            "deck": "l14",
+            "page": 22
+          },
+          {
+            "deck": "l14",
+            "page": 23
+          },
+          {
+            "deck": "l14",
+            "page": 24
+          },
+          {
+            "deck": "l14",
+            "page": 25
+          },
+          {
+            "deck": "l14",
+            "page": 26
+          },
+          {
+            "deck": "l14",
+            "page": 30
+          },
+          {
+            "deck": "l14",
+            "page": 31
+          },
+          {
+            "deck": "l14",
+            "page": 32
+          },
+          {
+            "deck": "l14",
+            "page": 33
+          },
+          {
+            "deck": "l14",
+            "page": 34
+          },
+          {
+            "deck": "l14",
+            "page": 35
+          },
+          {
+            "deck": "l14",
+            "page": 36
+          },
+          {
+            "deck": "l14",
+            "page": 37
+          }
+        ],
+        "body": "An inverting hysteresis comparator plus an RC feedback path oscillates by itself. The capacitor voltage uC drives the − input. R1 (to ground) and R2 (to the output) set the thresholds ±F·UOM, with F = R1/(R1 + R2).\nWhile uo = +UOM, C charges through R toward +UOM. When uC reaches +F·UOM the output flips to −UOM, and C charges toward −UOM until uC reaches −F·UOM. Then it flips back.\nEach half period is a three-element charge from −F·UOM toward +UOM that stops at +F·UOM:\n$$\\frac T2=RC\\ln\\frac{1+F}{1-F}\\quad\\Rightarrow\\quad T=2RC\\ln\\left(1+\\frac{2R_1}{R_2}\\right)$$\nuo is a square wave; uC is made of exponential pieces between the thresholds.\nDiodes with a potentiometer can give different charge and discharge paths, which changes the duty cycle.\nA square wave fed into an integrator gives a triangle wave; feeding that back to a non-inverting hysteresis comparator gives the triangle-wave generator. The slides mark these generators as extra (*).",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "R = 10 kΩ, C = 0.1 µF, R1 = R2 = 10 kΩ. F = 0.5 and RC = 1 ms:\n$$T=2\\times1\\ \\mathrm{ms}\\times\\ln3=2.197\\ \\mathrm{ms},\\qquad f=455\\ \\mathrm{Hz}$$"
+          }
+        ],
+        "check": {
+          "question": "You increase R. What happens to the frequency?",
+          "options": [
+            "It rises",
+            "It falls"
+          ],
+          "answer": 1,
+          "explanation": "The capacitor charges more slowly, so each half period gets longer."
+        },
+        "drill": [
+          "square-wave"
+        ]
+      },
+      {
+        "id": "oscillators",
+        "title": "When does a circuit oscillate by itself?",
+        "sources": [
+          {
+            "deck": "l14",
+            "page": 38
+          },
+          {
+            "deck": "l14",
+            "page": 39
+          },
+          {
+            "deck": "l14",
+            "page": 40
+          },
+          {
+            "deck": "l14",
+            "page": 41
+          },
+          {
+            "deck": "l14",
+            "page": 42
+          },
+          {
+            "deck": "l14",
+            "page": 43
+          },
+          {
+            "deck": "l14",
+            "page": 44
+          },
+          {
+            "deck": "l14",
+            "page": 45
+          },
+          {
+            "deck": "l14",
+            "page": 46
+          },
+          {
+            "deck": "l14",
+            "page": 47
+          },
+          {
+            "deck": "l14",
+            "page": 48
+          },
+          {
+            "deck": "l14",
+            "page": 49
+          },
+          {
+            "deck": "l14",
+            "page": 50
+          },
+          {
+            "deck": "l14",
+            "page": 51
+          },
+          {
+            "deck": "l14",
+            "page": 52
+          },
+          {
+            "deck": "l14",
+            "page": 53
+          },
+          {
+            "deck": "l14",
+            "page": 54
+          },
+          {
+            "deck": "l14",
+            "page": 55
+          }
+        ],
+        "body": "Positive feedback strong enough to keep a signal going with no input is self-oscillation. With amplifier gain A and (positive) feedback F, the condition is AF = 1:\n$$|AF|=1\\ \\text{(amplitude)},\\qquad \\varphi_A+\\varphi_F=2n\\pi\\ \\text{(phase)}$$\nTo start from noise, |AF| must be a little above 1. The amplitude then grows until the amplifier limits it, for example with diodes in the feedback path.\nFor a sine wave the loop needs a frequency-selective network, so that the condition holds at one frequency only.\nWien bridge (RC in series, then RC in parallel): at f0 its output is in phase with its input and exactly one third as large. So the amplifier, a non-inverting op-amp stage, needs a gain of at least 3:\n$$f_0=\\frac{1}{2\\pi RC},\\qquad 1+\\frac{R_F}{R_1}\\ge3\\ \\Rightarrow\\ R_F\\ge2R_1$$\nLC oscillators use an LC tank for higher frequencies. The slides mark the wave generators as extra (*): know the conditions and the Wien-bridge f0.",
+        "sections": [
+          {
+            "title": "Worked example",
+            "body": "R = 10 kΩ and C = 0.01 µF give f0 = 1/(2π × 10⁻⁴ s) = 1592 Hz. With R1 = 10 kΩ, RF must be at least 20 kΩ, in practice slightly more so it can start."
+          }
+        ],
+        "check": {
+          "question": "Wien-bridge oscillator with R1 = 10 kΩ and RF = 15 kΩ. Will it oscillate?",
+          "options": [
+            "Yes",
+            "No: the gain 2.5 is below 3"
+          ],
+          "answer": 1,
+          "explanation": "1 + 15/10 = 2.5, so |AF| = 2.5 × 1/3 < 1 and any oscillation dies away."
+        }
+      }
+    ]
+  },
+  {
     "id": "lab-instruments",
     "title": "Basic electrical instruments",
     "subtitle": "Experiment 1 · Measurement and circuit laws",

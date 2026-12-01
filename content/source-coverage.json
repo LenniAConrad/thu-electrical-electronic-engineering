@@ -5744,5 +5744,3939 @@
         "presentation": "Reflowed topic text and authored diagrams; no slide image published."
       }
     ]
+  },
+  "l06": {
+    "file": "L06 Transient Analysis.pptx",
+    "sha256": "9e6ed1faa10944e918e8a8aa4bda7174be1376a6ad8d153996cac4b8e4a0ce70",
+    "pages": [
+      {
+        "page": 1,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      },
+      {
+        "page": 2,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 3,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 4,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 5,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 6,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 7,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 8,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 9,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 10,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 11,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 12,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 13,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 14,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 15,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "switching-rule"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 16,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 17,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 18,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 19,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 20,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 21,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 22,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 23,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 24,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rc-charging"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 25,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rl-circuits"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 26,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "rl-circuits"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 27,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 28,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 29,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 30,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 31,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 32,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 33,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 34,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 35,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 36,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 37,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 38,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "three-element"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 39,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "pulse-rc"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 40,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "pulse-rc"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 41,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "pulse-rc"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 42,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "pulse-rc"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 43,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "pulse-rc"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 44,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "pulse-rc"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 45,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "pulse-rc"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 46,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 47,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 48,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 49,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 50,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 51,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 52,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 53,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 54,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 55,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 56,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 57,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 58,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "transients",
+            "topic": "two-capacitors"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 59,
+        "status": "context-only",
+        "reason": "Second-order-looking L–C circuits marked as self-learning in the slides; not reproduced."
+      },
+      {
+        "page": 60,
+        "status": "context-only",
+        "reason": "Second-order-looking L–C circuits marked as self-learning in the slides; not reproduced."
+      },
+      {
+        "page": 61,
+        "status": "context-only",
+        "reason": "Self-learning L–C example with a parallel voltage source; not reproduced."
+      },
+      {
+        "page": 62,
+        "status": "context-only",
+        "reason": "Self-learning L–C example with a parallel voltage source; not reproduced."
+      },
+      {
+        "page": 63,
+        "status": "context-only",
+        "reason": "Self-learning L–C example with a parallel voltage source; not reproduced."
+      },
+      {
+        "page": 64,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 65,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      }
+    ]
+  },
+  "l07": {
+    "file": "newL07-08 Semiconductor.pptx",
+    "sha256": "b857ed0097427fabfab88ffd8f2630a6f7fdc2a36721eaa60b61b0ce0abe50fa",
+    "pages": [
+      {
+        "page": 1,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      },
+      {
+        "page": 2,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 3,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 4,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 5,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 6,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 7,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 8,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 9,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 10,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 11,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 12,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 13,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 14,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 15,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 16,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 17,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 18,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 19,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 20,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 21,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 22,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 23,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 24,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 25,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 26,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 27,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "pn-junction"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 28,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "diode-models"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 29,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "diode-models"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 30,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "diode-models"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 31,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "diode-models"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 32,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "diode-waveforms"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 33,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "diode-waveforms"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 34,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "zener"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 35,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "zener"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 36,
+        "status": "context-only",
+        "reason": "LED, photodiode and optocoupler applications: described for background, not reproduced."
+      },
+      {
+        "page": 37,
+        "status": "context-only",
+        "reason": "LED, photodiode and optocoupler applications: described for background, not reproduced."
+      },
+      {
+        "page": 38,
+        "status": "context-only",
+        "reason": "LED, photodiode and optocoupler applications: described for background, not reproduced."
+      },
+      {
+        "page": 39,
+        "status": "context-only",
+        "reason": "LED, photodiode and optocoupler applications: described for background, not reproduced."
+      },
+      {
+        "page": 40,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 41,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 42,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 43,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 44,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 45,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 46,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 47,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 48,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 49,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 50,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 51,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 52,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 53,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "semiconductors",
+            "topic": "bjt-regions"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 54,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      }
+    ]
+  },
+  "l09": {
+    "file": "L09-10 Amplifier.pptx",
+    "sha256": "ba89a1e8063853d9eef0a43168f243147f8e109539db70aa7788847431dadf55",
+    "pages": [
+      {
+        "page": 1,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      },
+      {
+        "page": 2,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 3,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 4,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 5,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 6,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 7,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 8,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 9,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 10,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 11,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 12,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 13,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 14,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 15,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 16,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 17,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 18,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 19,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 20,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 21,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "amp-basics"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 22,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 23,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 24,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 25,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 26,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 27,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 28,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 29,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 30,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 31,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 32,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 33,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 34,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 35,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "small-signal"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 36,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 37,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 38,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 39,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 40,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 41,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 42,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 43,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 44,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 45,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "fixed-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 46,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      }
+    ]
+  },
+  "l10": {
+    "file": "L10 Amplifier (2) & Emitter follower.pptx",
+    "sha256": "08b1df6cd3706d21510bab941986185b4c8fb974b855d19c3f0d6189fa9c79e2",
+    "pages": [
+      {
+        "page": 1,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      },
+      {
+        "page": 2,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 3,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 4,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 5,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 6,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 7,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 8,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 9,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 10,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 11,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 12,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 13,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 14,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 15,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 16,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 17,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 18,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 19,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 20,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 21,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "divider-bias"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 22,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "emitter-follower"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 23,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "emitter-follower"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 24,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "emitter-follower"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 25,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "emitter-follower"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 26,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "emitter-follower"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 27,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "emitter-follower"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 28,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "emitter-follower"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 29,
+        "status": "context-only",
+        "reason": "Composite (Darlington) transistor, marked “not required” in the slides."
+      },
+      {
+        "page": 30,
+        "status": "context-only",
+        "reason": "Composite (Darlington) transistor, marked “not required” in the slides."
+      },
+      {
+        "page": 31,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 32,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 33,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 34,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 35,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 36,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 37,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 38,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 39,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 40,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 41,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 42,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 43,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 44,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 45,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 46,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 47,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      }
+    ]
+  },
+  "l11": {
+    "file": "L11 Amplifier with stable Q & Integrated Amplifier.pptx",
+    "sha256": "f948698cf5272b6d837ad96fded99190c33fc195279b9392035196c8db91a7b7",
+    "pages": [
+      {
+        "page": 1,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      },
+      {
+        "page": 2,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 3,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 4,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "amplifiers",
+            "topic": "multistage"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 5,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 6,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 7,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 8,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 9,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 10,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 11,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 12,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 13,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 14,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 15,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 16,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 17,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 18,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 19,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 20,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 21,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 22,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 23,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 24,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 25,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 26,
+        "status": "context-only",
+        "reason": "Differential amplifier (common/differential mode, CMRR, long-tail pair): marked “important but not tested” in the slides; summarised in one sentence only."
+      },
+      {
+        "page": 27,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 28,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 29,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 30,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 31,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 32,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 33,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 34,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 35,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 36,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 37,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      }
+    ]
+  },
+  "l12": {
+    "file": "L12_Negative_Feedback_1118.pptx",
+    "sha256": "a0b741639206e415316b44696d0a3f7cadaa78de4ff6b0c7f06f34b47f0a3c83",
+    "pages": [
+      {
+        "page": 1,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      },
+      {
+        "page": 2,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 3,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-idea"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 4,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-idea"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 5,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-idea"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 6,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-idea"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 7,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-idea"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 8,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-idea"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 9,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 10,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 11,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 12,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 13,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 14,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 15,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 16,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 17,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 18,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 19,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 20,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 21,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 22,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 23,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 24,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 25,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 26,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 27,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-polarity"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 28,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-idea"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 29,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-idea"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 30,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 31,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 32,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "feedback-types"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 33,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 34,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 35,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 36,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 37,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 38,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 39,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 40,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 41,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 42,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 43,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 44,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 45,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      }
+    ]
+  },
+  "l13": {
+    "file": "L13 Linear Applications of Integrated Amplifier.pptx",
+    "sha256": "31ce05582dfa2a36ac48410178b1cb7823b3f0147305141152bd14ae930f4ad4",
+    "pages": [
+      {
+        "page": 1,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      },
+      {
+        "page": 2,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 3,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 4,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 5,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 6,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 7,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 8,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 9,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "negative-feedback",
+            "topic": "deep-feedback-gain"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 10,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 11,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "ideal-op-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 12,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 13,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 14,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 15,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 16,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 17,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 18,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 19,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 20,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "inverting-amp"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 21,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "summing-difference"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 22,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "summing-difference"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 23,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "summing-difference"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 24,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "integrator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 25,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "integrator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 26,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "integrator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 27,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "integrator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 28,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "cascade-limiter"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 29,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "cascade-limiter"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 30,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "cascade-limiter"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 31,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "cascade-limiter"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 32,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      }
+    ]
+  },
+  "l14": {
+    "file": "L14 non-linear Applications of Int Amps.pptx",
+    "sha256": "9e62ecc7cde4dcffecf55208dd7ebb5ab89192fad0ac3b6b387f95478a510796",
+    "pages": [
+      {
+        "page": 1,
+        "status": "context-only",
+        "reason": "Title, section, picture or closing page; the substance is in the mapped neighbouring slides."
+      },
+      {
+        "page": 2,
+        "status": "context-only",
+        "reason": "Summary, quiz or intermediate step of a neighbouring mapped example; its content is covered by that topic."
+      },
+      {
+        "page": 3,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "cascade-limiter"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 4,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-linear",
+            "topic": "cascade-limiter"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 5,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "comparator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 6,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "comparator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 7,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "comparator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 8,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 9,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 10,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 11,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 12,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "noninverting-hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 13,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "noninverting-hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 14,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 15,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 16,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 17,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "hysteresis"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 18,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "comparator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 19,
+        "status": "context-only",
+        "reason": "Section title page for wave generators."
+      },
+      {
+        "page": 20,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "comparator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 21,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 22,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 23,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 24,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 25,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 26,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 27,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "comparator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 28,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "comparator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 29,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "comparator"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 30,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 31,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 32,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 33,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 34,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 35,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 36,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 37,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "square-wave"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 38,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 39,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 40,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 41,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 42,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 43,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 44,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 45,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 46,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 47,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 48,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 49,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 50,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 51,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 52,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 53,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 54,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 55,
+        "status": "mapped-source",
+        "sections": [
+          {
+            "lecture": "op-amp-nonlinear",
+            "topic": "oscillators"
+          }
+        ],
+        "presentation": "Rewritten in plain words with authored diagrams and new worked numbers; no slide image or slide text block published."
+      },
+      {
+        "page": 56,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 57,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 58,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 59,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 60,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 61,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 62,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 63,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 64,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 65,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      },
+      {
+        "page": 66,
+        "status": "context-only",
+        "reason": "LC oscillators (mutual inductance, three-point circuits): marked as extra (*) in the slides; mentioned in one sentence only."
+      }
+    ]
   }
 }

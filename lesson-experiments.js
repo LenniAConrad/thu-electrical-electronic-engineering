@@ -1,5 +1,6 @@
 /* Small, deterministic circuit models shared by the homepage and topic experiments. */
 const LessonExperiments=(()=>{
+ const extra={};// Experiments registered by later scripts (see analog-experiments.js).
  const fmt=n=>Number(n.toFixed(3)).toString(),rad=x=>x*Math.PI/180;
  const specs={
   ohm:{title:'How much current will flow?',action:'Keep the voltage fixed and double the resistance. What happens to the current?',controls:[['v','Battery voltage',1,12,1,6,'V'],['r','Resistance',1,12,1,3,'Ω']],notice:'An ideal DC voltage source and an ohmic resistor. The arrow is the positive reference direction.'},
@@ -13,6 +14,7 @@ const LessonExperiments=(()=>{
   power:{title:'Separate consumed and returned energy',action:'Move the phase difference toward 90°. Apparent power stays fixed; what happens to active power?',controls:[['phase','Voltage − current phase',-90,90,5,45,'°'],['s','Apparent power',5,100,5,50,'VA']],notice:'A passive sinusoidal load. Q is positive for an inductive load and negative for a capacitive load.'}
  };
  function model(id,p){
+  if(extra[id])return extra[id].model(p);
   switch(id){
    case 'ohm':return {current:p.v/p.r,voltage:p.v,power:p.v*p.v/p.r};
    case 'kcl':return {upper:p.v/3,lower:p.v/p.r,total:p.v/3+p.v/p.r};
@@ -61,7 +63,7 @@ const LessonExperiments=(()=>{
   const scale=id==='series'?8:1.05,endX=115+x*scale,endY=155-y*scale;
   return `${wire('M70 155H280 M115 285V25')}<path d="M115 155H${endX}V${endY}Z" fill="#f3eef9" stroke="#68419a" stroke-width="2.5"/><circle cx="${endX}" cy="${endY}" r="5" fill="#198069"/>${text(290,100,id==='series'?`R = ${fmt(x)} Ω`:`P = ${fmt(x)} W`)}${text(290,155,id==='series'?`X = ${fmt(y)} Ω`:`Q = ${fmt(y)} var`)}${text(290,210,id==='series'?`|Z| = ${fmt(result.magnitude)} Ω`:`S = ${fmt(result.s)} VA`)}${text(125,30,id==='series'?'+jX':'+Q')}${text(250,180,id==='series'?'R':'P')}${text(75,180,'0')}`;
  }
- function resultText(id,p,r){switch(id){
+ function resultText(id,p,r){if(extra[id])return extra[id].result(p,r);switch(id){
   case 'ohm':return `I = ${p.v} / ${p.r} = ${fmt(r.current)} A. Power = ${fmt(r.power)} W.`;
   case 'kcl':return `${fmt(r.total)} A enters; ${fmt(r.upper)} A + ${fmt(r.lower)} A leaves. Charge is conserved.`;
   case 'thevenin':return `Load current = ${fmt(r.current)} A. Load voltage = ${fmt(r.voltage)} V, below the ${p.v} V open-circuit value.`;
@@ -71,7 +73,7 @@ const LessonExperiments=(()=>{
   case 'series':return `|Z| = ${fmt(r.magnitude)} Ω; I = ${fmt(r.current)} A RMS. Current ${r.angle>0?'lags':r.angle<0?'leads':'is in phase with'} voltage${r.angle?` by ${fmt(Math.abs(r.angle))}°`:''}.`;
   case 'power':return `P = ${fmt(r.p)} W; Q = ${fmt(r.q)} var; S = ${r.s} VA. Power factor = ${fmt(Math.cos(rad(p.phase)))}.`;
  }}
- function svg(id,p){const r=model(id,p);return id==='phasors'?phasorPicture(p):['ohm','kcl','thevenin'].includes(id)?circuit(p,r,id):['series','power'].includes(id)?vectors(id,p,r):wave(id,p,r);}
+ function svg(id,p){const r=model(id,p);if(extra[id])return extra[id].svg(p,r);return id==='phasors'?phasorPicture(p):['ohm','kcl','thevenin'].includes(id)?circuit(p,r,id):['series','power'].includes(id)?vectors(id,p,r):wave(id,p,r);}
  // Measure alternative narration at the current width. Disclosures remain free to grow.
  function reserveText(element,alternatives){
   let width=0;
@@ -83,7 +85,7 @@ const LessonExperiments=(()=>{
   return ()=>observer?.disconnect();
  }
  function mount(root,id,previous={},onChange=()=>{}){
-  const spec=specs[id];if(!spec)return;
+  const spec=specs[id]||extra[id]?.spec;if(!spec)return;
   const values={};for(const [key,,min,max,step,initial] of spec.controls){const n=Number(previous[key]);values[key]=Number.isFinite(n)&&n>=min&&n<=max?min+Math.round((n-min)/step)*step:initial;}
   const timed='time' in values;
   root.classList.add('inline-experiment');root.innerHTML=`<span class="try-label">Try it yourself</span><h3>${spec.title}</h3><p>${spec.action}</p><div class="experiment-figure" tabindex="0" role="region" aria-label="${spec.title}: diagram"><svg class="experiment-picture" viewBox="0 0 560 320" role="img" aria-label="${spec.title}"></svg></div><div class="experiment-controls">${spec.controls.map(([key,label,min,max,step,,unit])=>`<label><span>${label}<output data-value="${key}"></output></span><input type="range" data-control="${key}" aria-label="${label}" min="${min}" max="${max}" step="${step}" value="${values[key]}"></label>`).join('')}</div>${timed?'<div class="experiment-playback" aria-label="Cycle playback"><button type="button" data-play>Play cycle</button><button type="button" data-step="-1">← Previous</button><button type="button" data-step="1">Next →</button><button type="button" data-replay>Replay</button></div><p class="playback-status" role="status">Paused. Step through the cycle or press Play.</p>':''}<p class="experiment-result" aria-live="polite"></p><details class="experiment-assumptions"><summary>How to read this model</summary><p class="experiment-note">${spec.notice}</p></details>`;
@@ -105,5 +107,6 @@ const LessonExperiments=(()=>{
   const release=reserveText(result,variants.map(p=>resultText(id,p,model(id,p))));
   return {pause,destroy(){destroyed=true;pause();release();observer?.disconnect();document.removeEventListener('visibilitychange',visibility);motion.removeEventListener('change',reduce);article.removeEventListener('toggle',disclosure,true);}};
  }
- return {specs,model,svg,mount,fmt,reserveText};
+ function register(id,definition){extra[id]=definition;}
+ return {specs,model,svg,mount,fmt,reserveText,register,extra};
 })();
